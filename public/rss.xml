@@ -8,13 +8,94 @@
     <atom:link href="https://geminishkv.tech/rss.xml" rel="self" type="application/rss+xml"/>
     <description>Блог по AppSec &amp; DevSecOps — Илья Шмаков (geminishkv)</description>
     <language>ru-RU</language>
-    <lastBuildDate>Mon, 23 Nov 2026 07:11:18 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 07:14:07 GMT</lastBuildDate>
     <managingEditor>shmakovis@inbox.ru (Илья Шмаков)</managingEditor>
     <image>
       <url>https://geminishkv.tech/img/hero/avatar.jpg</url>
       <title>geminishkv — AppSec &amp; DevSecOps Блог (RU)</title>
       <link>https://geminishkv.tech/</link>
     </image>
+    <item>
+      <title>Праздник «Благодарения» описывает ощущение</title>
+      <link>https://geminishkv.tech/blog/694/</link>
+      <guid isPermaLink="true">https://geminishkv.tech/blog/694/</guid>
+      <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
+      <description>Праздник «Благодарения» описывает ощущение 😅🤣 #lol</description>
+      <enclosure url="https://geminishkv.tech/img/blog/694.jpg" type="image/jpeg" length="0"/>
+      <author>shmakovis@inbox.ru (Илья Шмаков)</author>
+    </item>
+    <item>
+      <title>ТОРтилья с луком...</title>
+      <link>https://geminishkv.tech/blog/693/</link>
+      <guid isPermaLink="true">https://geminishkv.tech/blog/693/</guid>
+      <pubDate>Thu, 26 Nov 2026 00:00:00 GMT</pubDate>
+      <description>🌐 ТОРтилья с луком... •  Исследователи из Calif несколько часов назад выкатили интересное исследование, в рамках которого описали технические подробности 1-click уязвимости в Tor Browser, которая позволяет деанонимизировать пользователей и раскрывать их реальный ip-адрес. ➡️ htt</description>
+      <enclosure url="https://geminishkv.tech/img/blog/693.jpg" type="image/jpeg" length="0"/>
+      <author>shmakovis@inbox.ru (Илья Шмаков)</author>
+    </item>
+    <item>
+      <title>Кстати, тут проходят Всероссийские соревнования по безопасной разработке в Екате (Екатеринбург) на базе Уральского фестиваля кибербе­зопасности.</title>
+      <link>https://geminishkv.tech/blog/691/</link>
+      <guid isPermaLink="true">https://geminishkv.tech/blog/691/</guid>
+      <pubDate>Wed, 25 Nov 2026 00:00:00 GMT</pubDate>
+      <description>Кстати, тут проходят Всероссийские соревнования по безопасной разработке в Екате (Екатеринбург) на базе Уральского фестиваля кибербе­зопасности.  Меня пригласили принять участие в жюри, посмотреть на текущее развитие и отбор участников. Приятно когда с Урала возвращаются к своим </description>
+      <enclosure url="https://geminishkv.tech/img/blog/691.jpg" type="image/jpeg" length="0"/>
+      <author>shmakovis@inbox.ru (Илья Шмаков)</author>
+    </item>
+    <item>
+      <title>Маркетинг на уровне «много лосося»</title>
+      <link>https://geminishkv.tech/blog/690/</link>
+      <guid isPermaLink="true">https://geminishkv.tech/blog/690/</guid>
+      <pubDate>Wed, 25 Nov 2026 00:00:00 GMT</pubDate>
+      <description>Маркетинг на уровне «много лосося» Для «кожаных» можно?  #lol</description>
+      <enclosure url="https://geminishkv.tech/img/blog/690.jpg" type="image/jpeg" length="0"/>
+      <author>shmakovis@inbox.ru (Илья Шмаков)</author>
+    </item>
+    <item>
+      <title>Корочь, не устоял и думаю получилось хорошо</title>
+      <link>https://geminishkv.tech/blog/689/</link>
+      <guid isPermaLink="true">https://geminishkv.tech/blog/689/</guid>
+      <pubDate>Wed, 25 Nov 2026 00:00:00 GMT</pubDate>
+      <description>Корочь, не устоял и думаю получилось хорошо 😅🙃</description>
+      <enclosure url="https://geminishkv.tech/img/blog/689.jpg" type="image/jpeg" length="0"/>
+      <author>shmakovis@inbox.ru (Илья Шмаков)</author>
+    </item>
+    <item>
+      <title>Доброе, родное сердце,</title>
+      <link>https://geminishkv.tech/blog/688/</link>
+      <guid isPermaLink="true">https://geminishkv.tech/blog/688/</guid>
+      <pubDate>Wed, 25 Nov 2026 00:00:00 GMT</pubDate>
+      <description>Доброе, родное сердце, Ну что, догнало? 😅 #lol</description>
+      <enclosure url="https://geminishkv.tech/img/blog/688.jpg" type="image/jpeg" length="0"/>
+      <author>shmakovis@inbox.ru (Илья Шмаков)</author>
+    </item>
+    <item>
+      <title>#lol</title>
+      <link>https://geminishkv.tech/blog/687/</link>
+      <guid isPermaLink="true">https://geminishkv.tech/blog/687/</guid>
+      <pubDate>Tue, 24 Nov 2026 00:00:00 GMT</pubDate>
+      <description>#lol</description>
+      <enclosure url="https://geminishkv.tech/img/hero/avatar.jpg" type="image/jpeg" length="0"/>
+      <author>shmakovis@inbox.ru (Илья Шмаков)</author>
+    </item>
+    <item>
+      <title>Актуалочка</title>
+      <link>https://geminishkv.tech/blog/686/</link>
+      <guid isPermaLink="true">https://geminishkv.tech/blog/686/</guid>
+      <pubDate>Mon, 23 Nov 2026 00:00:00 GMT</pubDate>
+      <description>Актуалочка 😅🤣🫡 #lol</description>
+      <enclosure url="https://geminishkv.tech/img/blog/686.jpg" type="image/jpeg" length="0"/>
+      <author>shmakovis@inbox.ru (Илья Шмаков)</author>
+    </item>
+    <item>
+      <title>Хотели поиграть в GTA VI на ПК? Хакеры уже подготовили для вас инфостилер</title>
+      <link>https://geminishkv.tech/blog/685/</link>
+      <guid isPermaLink="true">https://geminishkv.tech/blog/685/</guid>
+      <pubDate>Mon, 23 Nov 2026 00:00:00 GMT</pubDate>
+      <description>😈 Хотели поиграть в GTA VI на ПК? Хакеры уже подготовили для вас инфостилер  — Исследователи Bitdefender обнаружили поддельный клиент GTA6Cloud, который обещает запускать GTA VI на Windows через трансляцию с консоли, но вместо игры пользователи получают вредоносную программу Для</description>
+      <enclosure url="https://geminishkv.tech/img/blog/685.jpg" type="image/jpeg" length="0"/>
+      <author>shmakovis@inbox.ru (Илья Шмаков)</author>
+    </item>
     <item>
       <title>Ну и для Вайба</title>
       <link>https://geminishkv.tech/blog/684/</link>
