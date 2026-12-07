@@ -8,13 +8,49 @@
     <atom:link href="https://geminishkv.tech/rss.xml" rel="self" type="application/rss+xml"/>
     <description>Блог по AppSec &amp; DevSecOps — Илья Шмаков (geminishkv)</description>
     <language>ru-RU</language>
-    <lastBuildDate>Mon, 30 Nov 2026 07:14:07 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 07:14:04 GMT</lastBuildDate>
     <managingEditor>shmakovis@inbox.ru (Илья Шмаков)</managingEditor>
     <image>
       <url>https://geminishkv.tech/img/hero/avatar.jpg</url>
       <title>geminishkv — AppSec &amp; DevSecOps Блог (RU)</title>
       <link>https://geminishkv.tech/</link>
     </image>
+    <item>
+      <title>Доброе утро, родное сердце, давай глянем на типичные отмазки</title>
+      <link>https://geminishkv.tech/blog/698/</link>
+      <guid isPermaLink="true">https://geminishkv.tech/blog/698/</guid>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Доброе утро, родное сердце, давай глянем на типичные отмазки  #lol</description>
+      <enclosure url="https://geminishkv.tech/img/blog/698.jpg" type="image/jpeg" length="0"/>
+      <author>shmakovis@inbox.ru (Илья Шмаков)</author>
+    </item>
+    <item>
+      <title>Кстати, &quot;наша&quot; релизнула пушку, которая актуальна будет в подарок своей. Вот тут почекай</title>
+      <link>https://geminishkv.tech/blog/697/</link>
+      <guid isPermaLink="true">https://geminishkv.tech/blog/697/</guid>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Кстати, &quot;наша&quot; релизнула пушку, которая актуальна будет в подарок своей. Вот тут почекай #lol</description>
+      <enclosure url="https://geminishkv.tech/img/blog/697.jpg" type="image/jpeg" length="0"/>
+      <author>shmakovis@inbox.ru (Илья Шмаков)</author>
+    </item>
+    <item>
+      <title>К новому году готов</title>
+      <link>https://geminishkv.tech/blog/696/</link>
+      <guid isPermaLink="true">https://geminishkv.tech/blog/696/</guid>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
+      <description>К новому году готов #lol</description>
+      <enclosure url="https://geminishkv.tech/img/blog/696.jpg" type="image/jpeg" length="0"/>
+      <author>shmakovis@inbox.ru (Илья Шмаков)</author>
+    </item>
+    <item>
+      <title>#lol</title>
+      <link>https://geminishkv.tech/blog/695/</link>
+      <guid isPermaLink="true">https://geminishkv.tech/blog/695/</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
+      <description>#lol</description>
+      <enclosure url="https://geminishkv.tech/img/blog/695.jpg" type="image/jpeg" length="0"/>
+      <author>shmakovis@inbox.ru (Илья Шмаков)</author>
+    </item>
     <item>
       <title>Праздник «Благодарения» описывает ощущение</title>
       <link>https://geminishkv.tech/blog/694/</link>
