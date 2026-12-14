@@ -8,13 +8,85 @@
     <atom:link href="https://geminishkv.tech/rss.xml" rel="self" type="application/rss+xml"/>
     <description>Блог по AppSec &amp; DevSecOps — Илья Шмаков (geminishkv)</description>
     <language>ru-RU</language>
-    <lastBuildDate>Mon, 07 Dec 2026 07:14:04 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 07:23:25 GMT</lastBuildDate>
     <managingEditor>shmakovis@inbox.ru (Илья Шмаков)</managingEditor>
     <image>
       <url>https://geminishkv.tech/img/hero/avatar.jpg</url>
       <title>geminishkv — AppSec &amp; DevSecOps Блог (RU)</title>
       <link>https://geminishkv.tech/</link>
     </image>
+    <item>
+      <title>hotd0g</title>
+      <link>https://geminishkv.tech/blog/711/</link>
+      <guid isPermaLink="true">https://geminishkv.tech/blog/711/</guid>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
+      <description>hotd0g На GitHub слили 0day-эксплоит для iOS, который позволяет приложениям обходить песочницу и читать ваши данные без разрешения. Заявлен доступ на чтение и запись к файлам в директориях Containers, Media и Library. На практике это означает, что сейчас любое приложение может не</description>
+      <enclosure url="https://geminishkv.tech/img/hero/avatar.jpg" type="image/jpeg" length="0"/>
+      <author>shmakovis@inbox.ru (Илья Шмаков)</author>
+    </item>
+    <item>
+      <title>Ну и под конец рабочего дня приятные и очень милые подгоны от коллег, - это всегда ценно</title>
+      <link>https://geminishkv.tech/blog/710/</link>
+      <guid isPermaLink="true">https://geminishkv.tech/blog/710/</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Ну и под конец рабочего дня приятные и очень милые подгоны от коллег, - это всегда ценно 🫶🙏 Классных выходных, обнял приподнял родное сердце  Скоро будем возвращаться в техничку, пока разрываюсь максимально 🙃 #specialty #course</description>
+      <enclosure url="https://geminishkv.tech/img/blog/710.jpg" type="image/jpeg" length="0"/>
+      <author>shmakovis@inbox.ru (Илья Шмаков)</author>
+    </item>
+    <item>
+      <title>Когда подходишь с умом к делу</title>
+      <link>https://geminishkv.tech/blog/709/</link>
+      <guid isPermaLink="true">https://geminishkv.tech/blog/709/</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Когда подходишь с умом к делу 🙃 #lol</description>
+      <enclosure url="https://geminishkv.tech/img/blog/709.jpg" type="image/jpeg" length="0"/>
+      <author>shmakovis@inbox.ru (Илья Шмаков)</author>
+    </item>
+    <item>
+      <title>Помни, что не только намек это, но и важное напоминание для тебя</title>
+      <link>https://geminishkv.tech/blog/708/</link>
+      <guid isPermaLink="true">https://geminishkv.tech/blog/708/</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Помни, что не только намек это, но и важное напоминание для тебя 🫶🙏</description>
+      <enclosure url="https://geminishkv.tech/img/blog/708.jpg" type="image/jpeg" length="0"/>
+      <author>shmakovis@inbox.ru (Илья Шмаков)</author>
+    </item>
+    <item>
+      <title>«Памагите» (с)</title>
+      <link>https://geminishkv.tech/blog/707/</link>
+      <guid isPermaLink="true">https://geminishkv.tech/blog/707/</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
+      <description>«Памагите» (с) #lol</description>
+      <enclosure url="https://geminishkv.tech/img/blog/707.jpg" type="image/jpeg" length="0"/>
+      <author>shmakovis@inbox.ru (Илья Шмаков)</author>
+    </item>
+    <item>
+      <title>Декабрьский Microsoft Patch Tuesday - 1327 уязвимостей. Что ж, будем посмотреть...</title>
+      <link>https://geminishkv.tech/blog/706/</link>
+      <guid isPermaLink="true">https://geminishkv.tech/blog/706/</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Декабрьский Microsoft Patch Tuesday - 1327 уязвимостей. Что ж, будем посмотреть... 🙄 @avleonovlive</description>
+      <enclosure url="https://geminishkv.tech/img/blog/706.jpg" type="image/jpeg" length="0"/>
+      <author>shmakovis@inbox.ru (Илья Шмаков)</author>
+    </item>
+    <item>
+      <title>AppSec &amp; DevSecOps</title>
+      <link>https://geminishkv.tech/blog/705/</link>
+      <guid isPermaLink="true">https://geminishkv.tech/blog/705/</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+      <description>🤣🤣🤣 #lol</description>
+      <enclosure url="https://geminishkv.tech/img/blog/705.jpg" type="image/jpeg" length="0"/>
+      <author>shmakovis@inbox.ru (Илья Шмаков)</author>
+    </item>
+    <item>
+      <title>77% российских компаний планируют усилить кибербезопасность в 2027 году.</title>
+      <link>https://geminishkv.tech/blog/704/</link>
+      <guid isPermaLink="true">https://geminishkv.tech/blog/704/</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
+      <description>77% российских компаний планируют усилить кибербезопасность в 2027 году.  🛡️ «Лаборатория Касперского» выделила пять основных тенденций, которые будут определять развитие корпоративной кибербезопасности в 2027 году. В основу прогноза легли результаты опроса 1800 сотрудников комп</description>
+      <enclosure url="https://geminishkv.tech/img/hero/avatar.jpg" type="image/jpeg" length="0"/>
+      <author>shmakovis@inbox.ru (Илья Шмаков)</author>
+    </item>
     <item>
       <title>Доброе утро, родное сердце, давай глянем на типичные отмазки</title>
       <link>https://geminishkv.tech/blog/698/</link>
