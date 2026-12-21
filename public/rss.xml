@@ -8,13 +8,58 @@
     <atom:link href="https://geminishkv.tech/rss.xml" rel="self" type="application/rss+xml"/>
     <description>Блог по AppSec &amp; DevSecOps — Илья Шмаков (geminishkv)</description>
     <language>ru-RU</language>
-    <lastBuildDate>Mon, 14 Dec 2026 07:23:25 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 07:14:10 GMT</lastBuildDate>
     <managingEditor>shmakovis@inbox.ru (Илья Шмаков)</managingEditor>
     <image>
       <url>https://geminishkv.tech/img/hero/avatar.jpg</url>
       <title>geminishkv — AppSec &amp; DevSecOps Блог (RU)</title>
       <link>https://geminishkv.tech/</link>
     </image>
+    <item>
+      <title>Ух, утреннее</title>
+      <link>https://geminishkv.tech/blog/720/</link>
+      <guid isPermaLink="true">https://geminishkv.tech/blog/720/</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Ух, утреннее 🤣 #lol</description>
+      <enclosure url="https://geminishkv.tech/img/blog/720.jpg" type="image/jpeg" length="0"/>
+      <author>shmakovis@inbox.ru (Илья Шмаков)</author>
+    </item>
+    <item>
+      <title>Родное сердце, короче, ну ты понимаешь</title>
+      <link>https://geminishkv.tech/blog/719/</link>
+      <guid isPermaLink="true">https://geminishkv.tech/blog/719/</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Родное сердце, короче, ну ты понимаешь 🫡😅🫶 #lol</description>
+      <enclosure url="https://geminishkv.tech/img/blog/719.jpg" type="image/jpeg" length="0"/>
+      <author>shmakovis@inbox.ru (Илья Шмаков)</author>
+    </item>
+    <item>
+      <title>Мне тут подкатили стикерпак подходящий для ситуаций любого рода в рабочий день</title>
+      <link>https://geminishkv.tech/blog/714/</link>
+      <guid isPermaLink="true">https://geminishkv.tech/blog/714/</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Мне тут подкатили стикерпак подходящий для ситуаций любого рода в рабочий день 😅🙃 Делюсь по братски  #lol</description>
+      <enclosure url="https://geminishkv.tech/img/hero/avatar.jpg" type="image/jpeg" length="0"/>
+      <author>shmakovis@inbox.ru (Илья Шмаков)</author>
+    </item>
+    <item>
+      <title>#lol</title>
+      <link>https://geminishkv.tech/blog/713/</link>
+      <guid isPermaLink="true">https://geminishkv.tech/blog/713/</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
+      <description>#lol</description>
+      <enclosure url="https://geminishkv.tech/img/blog/713.jpg" type="image/jpeg" length="0"/>
+      <author>shmakovis@inbox.ru (Илья Шмаков)</author>
+    </item>
+    <item>
+      <title>Mailbird confirms malware was hidden in some official Windows installers and in-app updates for its Mailbird Next email client.</title>
+      <link>https://geminishkv.tech/blog/712/</link>
+      <guid isPermaLink="true">https://geminishkv.tech/blog/712/</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
+      <description>🚨 Mailbird confirms malware was hidden in some official Windows installers and in-app updates for its Mailbird Next email client. Both clean and infected copies carried the same version number — 4.38.2. How to check if your PC was affected → https://thehackernews.com/2026/12/mal</description>
+      <enclosure url="https://geminishkv.tech/img/blog/712.jpg" type="image/jpeg" length="0"/>
+      <author>shmakovis@inbox.ru (Илья Шмаков)</author>
+    </item>
     <item>
       <title>hotd0g</title>
       <link>https://geminishkv.tech/blog/711/</link>

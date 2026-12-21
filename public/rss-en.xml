@@ -8,13 +8,670 @@
     <atom:link href="https://geminishkv.tech/rss-en.xml" rel="self" type="application/rss+xml"/>
     <description>AppSec &amp; DevSecOps blog by Ilya Shmakov (geminishkv)</description>
     <language>en-US</language>
-    <lastBuildDate>Mon, 14 Dec 2026 07:23:25 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 07:14:10 GMT</lastBuildDate>
     <managingEditor>shmakovis@inbox.ru (Ilya Shmakov)</managingEditor>
     <image>
       <url>https://geminishkv.tech/img/hero/avatar.jpg</url>
       <title>geminishkv — AppSec &amp; DevSecOps Blog (EN)</title>
       <link>https://geminishkv.tech/</link>
     </image>
+    <item>
+      <title>Wow, morning</title>
+      <link>https://geminishkv.tech/blog/en/720/</link>
+      <guid isPermaLink="true">https://geminishkv.tech/blog/en/720/</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Wow, morning 🤣 #lol</description>
+      <enclosure url="https://geminishkv.tech/img/blog/720.jpg" type="image/jpeg" length="0"/>
+      <author>shmakovis@inbox.ru (Ilya Shmakov)</author>
+    </item>
+    <item>
+      <title>Dear heart, in short, you understand</title>
+      <link>https://geminishkv.tech/blog/en/719/</link>
+      <guid isPermaLink="true">https://geminishkv.tech/blog/en/719/</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Dear heart, in short, you understand 🫡😅🫶 #lol</description>
+      <enclosure url="https://geminishkv.tech/img/blog/719.jpg" type="image/jpeg" length="0"/>
+      <author>shmakovis@inbox.ru (Ilya Shmakov)</author>
+    </item>
+    <item>
+      <title>They gave me a sticker pack suitable for any kind of situation on a working day</title>
+      <link>https://geminishkv.tech/blog/en/714/</link>
+      <guid isPermaLink="true">https://geminishkv.tech/blog/en/714/</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+      <description>They gave me a sticker pack suitable for any kind of situation on a working day 😅🙃 I share brotherly  #lol</description>
+      <enclosure url="https://geminishkv.tech/img/hero/avatar.jpg" type="image/jpeg" length="0"/>
+      <author>shmakovis@inbox.ru (Ilya Shmakov)</author>
+    </item>
+    <item>
+      <title>#lol</title>
+      <link>https://geminishkv.tech/blog/en/713/</link>
+      <guid isPermaLink="true">https://geminishkv.tech/blog/en/713/</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
+      <description>#lol</description>
+      <enclosure url="https://geminishkv.tech/img/blog/713.jpg" type="image/jpeg" length="0"/>
+      <author>shmakovis@inbox.ru (Ilya Shmakov)</author>
+    </item>
+    <item>
+      <title>Mailbird confirms malware was hidden in some official Windows installers and in-app updates for its Mailbird Next email client.</title>
+      <link>https://geminishkv.tech/blog/en/712/</link>
+      <guid isPermaLink="true">https://geminishkv.tech/blog/en/712/</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
+      <description>🚨 Mailbird confirms malware was hidden in some official Windows installers and in-app updates for its Mailbird Next email client. Both clean and infected copies carried the same version number — 4.38.2. How to check if your PC was affected → https://thehackernews.com/2026/12/mal</description>
+      <enclosure url="https://geminishkv.tech/img/blog/712.jpg" type="image/jpeg" length="0"/>
+      <author>shmakovis@inbox.ru (Ilya Shmakov)</author>
+    </item>
+    <item>
+      <title>hotd0g</title>
+      <link>https://geminishkv.tech/blog/en/711/</link>
+      <guid isPermaLink="true">https://geminishkv.tech/blog/en/711/</guid>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
+      <description>hotd0g A 0day exploit for iOS has been leaked to GitHub, allowing apps to bypass the sandbox and read your data without permission. Read and write access to files in the Containers, Media and Library directories is claimed. In practice, this means that now any application can qui</description>
+      <enclosure url="https://geminishkv.tech/img/hero/avatar.jpg" type="image/jpeg" length="0"/>
+      <author>shmakovis@inbox.ru (Ilya Shmakov)</author>
+    </item>
+    <item>
+      <title>Well, at the end of the working day, pleasant and very nice encouragements from colleagues are always valuable</title>
+      <link>https://geminishkv.tech/blog/en/710/</link>
+      <guid isPermaLink="true">https://geminishkv.tech/blog/en/710/</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Well, at the end of the working day, pleasant and very nice encouragements from colleagues are always valuable 🫶🙏 Have a great weekend, hugged and lifted my dear heart We’ll be returning to the technical room soon, while I’m torn as much as possible 🙃 #specialty #course</description>
+      <enclosure url="https://geminishkv.tech/img/blog/710.jpg" type="image/jpeg" length="0"/>
+      <author>shmakovis@inbox.ru (Ilya Shmakov)</author>
+    </item>
+    <item>
+      <title>When you approach business wisely</title>
+      <link>https://geminishkv.tech/blog/en/709/</link>
+      <guid isPermaLink="true">https://geminishkv.tech/blog/en/709/</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
+      <description>When you approach business wisely 🙃 #lol</description>
+      <enclosure url="https://geminishkv.tech/img/blog/709.jpg" type="image/jpeg" length="0"/>
+      <author>shmakovis@inbox.ru (Ilya Shmakov)</author>
+    </item>
+    <item>
+      <title>Remember that this is not only a hint, but also an important reminder for you</title>
+      <link>https://geminishkv.tech/blog/en/708/</link>
+      <guid isPermaLink="true">https://geminishkv.tech/blog/en/708/</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Remember that this is not only a hint, but also an important reminder for you 🫶🙏</description>
+      <enclosure url="https://geminishkv.tech/img/blog/708.jpg" type="image/jpeg" length="0"/>
+      <author>shmakovis@inbox.ru (Ilya Shmakov)</author>
+    </item>
+    <item>
+      <title>&quot;Pamagite&quot; (c)</title>
+      <link>https://geminishkv.tech/blog/en/707/</link>
+      <guid isPermaLink="true">https://geminishkv.tech/blog/en/707/</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
+      <description>&quot;Pamagite&quot; (c) #lol</description>
+      <enclosure url="https://geminishkv.tech/img/blog/707.jpg" type="image/jpeg" length="0"/>
+      <author>shmakovis@inbox.ru (Ilya Shmakov)</author>
+    </item>
+    <item>
+      <title>December Microsoft Patch Tuesday - 1327 vulnerabilities. Well, we&apos;ll see...</title>
+      <link>https://geminishkv.tech/blog/en/706/</link>
+      <guid isPermaLink="true">https://geminishkv.tech/blog/en/706/</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+      <description>December Microsoft Patch Tuesday - 1327 vulnerabilities. Well, we&apos;ll see... 🙄 @avleonovlive</description>
+      <enclosure url="https://geminishkv.tech/img/blog/706.jpg" type="image/jpeg" length="0"/>
+      <author>shmakovis@inbox.ru (Ilya Shmakov)</author>
+    </item>
+    <item>
+      <title>AppSec &amp; DevSecOps</title>
+      <link>https://geminishkv.tech/blog/en/705/</link>
+      <guid isPermaLink="true">https://geminishkv.tech/blog/en/705/</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+      <description>🤣🤣🤣 #lol</description>
+      <enclosure url="https://geminishkv.tech/img/blog/705.jpg" type="image/jpeg" length="0"/>
+      <author>shmakovis@inbox.ru (Ilya Shmakov)</author>
+    </item>
+    <item>
+      <title>77% of Russian companies plan to strengthen cybersecurity in 2027.</title>
+      <link>https://geminishkv.tech/blog/en/704/</link>
+      <guid isPermaLink="true">https://geminishkv.tech/blog/en/704/</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
+      <description>77% of Russian companies plan to strengthen cybersecurity in 2027. 🛡️ Kaspersky Lab has identified five main trends that will determine the development of corporate cybersecurity in 2027. The forecast was based on the results of a survey of 1,800 company employees from different</description>
+      <enclosure url="https://geminishkv.tech/img/hero/avatar.jpg" type="image/jpeg" length="0"/>
+      <author>shmakovis@inbox.ru (Ilya Shmakov)</author>
+    </item>
+    <item>
+      <title>Good morning, dear heart, let&apos;s look at typical excuses</title>
+      <link>https://geminishkv.tech/blog/en/698/</link>
+      <guid isPermaLink="true">https://geminishkv.tech/blog/en/698/</guid>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Good morning, dear heart, let&apos;s look at typical excuses  #lol</description>
+      <enclosure url="https://geminishkv.tech/img/blog/698.jpg" type="image/jpeg" length="0"/>
+      <author>shmakovis@inbox.ru (Ilya Shmakov)</author>
+    </item>
+    <item>
+      <title>By the way, “our” released a gun that would be useful as a gift for someone else. Check here</title>
+      <link>https://geminishkv.tech/blog/en/697/</link>
+      <guid isPermaLink="true">https://geminishkv.tech/blog/en/697/</guid>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
+      <description>By the way, “our” released a gun that would be useful as a gift for someone else. Check here #lol</description>
+      <enclosure url="https://geminishkv.tech/img/blog/697.jpg" type="image/jpeg" length="0"/>
+      <author>shmakovis@inbox.ru (Ilya Shmakov)</author>
+    </item>
+    <item>
+      <title>Ready for the new year</title>
+      <link>https://geminishkv.tech/blog/en/696/</link>
+      <guid isPermaLink="true">https://geminishkv.tech/blog/en/696/</guid>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Ready for the new year #lol</description>
+      <enclosure url="https://geminishkv.tech/img/blog/696.jpg" type="image/jpeg" length="0"/>
+      <author>shmakovis@inbox.ru (Ilya Shmakov)</author>
+    </item>
+    <item>
+      <title>#lol</title>
+      <link>https://geminishkv.tech/blog/en/695/</link>
+      <guid isPermaLink="true">https://geminishkv.tech/blog/en/695/</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
+      <description>#lol</description>
+      <enclosure url="https://geminishkv.tech/img/blog/695.jpg" type="image/jpeg" length="0"/>
+      <author>shmakovis@inbox.ru (Ilya Shmakov)</author>
+    </item>
+    <item>
+      <title>The Thanksgiving holiday describes the feeling</title>
+      <link>https://geminishkv.tech/blog/en/694/</link>
+      <guid isPermaLink="true">https://geminishkv.tech/blog/en/694/</guid>
+      <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
+      <description>The Thanksgiving holiday describes the feeling 😅🤣 #lol</description>
+      <enclosure url="https://geminishkv.tech/img/blog/694.jpg" type="image/jpeg" length="0"/>
+      <author>shmakovis@inbox.ru (Ilya Shmakov)</author>
+    </item>
+    <item>
+      <title>TORTILLA with onions...</title>
+      <link>https://geminishkv.tech/blog/en/693/</link>
+      <guid isPermaLink="true">https://geminishkv.tech/blog/en/693/</guid>
+      <pubDate>Thu, 26 Nov 2026 00:00:00 GMT</pubDate>
+      <description>🌐 TORTILLA with onions... • Researchers from Calif rolled out an interesting study a few hours ago, in which they described the technical details of a 1-click vulnerability in Tor Browser, which allows you to de-anonymize users and reveal their real IP address. ➡️ https://calif.</description>
+      <enclosure url="https://geminishkv.tech/img/blog/693.jpg" type="image/jpeg" length="0"/>
+      <author>shmakovis@inbox.ru (Ilya Shmakov)</author>
+    </item>
+    <item>
+      <title>By the way, the All-Russian secure development competition is taking place here in Ekata (Ekaterinburg) on ​​the basis of the Ural Cybersecurity Festival.</title>
+      <link>https://geminishkv.tech/blog/en/691/</link>
+      <guid isPermaLink="true">https://geminishkv.tech/blog/en/691/</guid>
+      <pubDate>Wed, 25 Nov 2026 00:00:00 GMT</pubDate>
+      <description>By the way, the All-Russian secure development competition is taking place here in Ekata (Ekaterinburg) on ​​the basis of the Ural Cybersecurity Festival. I was invited to take part in the jury, to look at the current development and selection of participants. It’s nice when peop</description>
+      <enclosure url="https://geminishkv.tech/img/blog/691.jpg" type="image/jpeg" length="0"/>
+      <author>shmakovis@inbox.ru (Ilya Shmakov)</author>
+    </item>
+    <item>
+      <title>Marketing at the “lots of salmon” level</title>
+      <link>https://geminishkv.tech/blog/en/690/</link>
+      <guid isPermaLink="true">https://geminishkv.tech/blog/en/690/</guid>
+      <pubDate>Wed, 25 Nov 2026 00:00:00 GMT</pubDate>
+      <description>Marketing at the “lots of salmon” level Is it possible for “leather” people?  #lol</description>
+      <enclosure url="https://geminishkv.tech/img/blog/690.jpg" type="image/jpeg" length="0"/>
+      <author>shmakovis@inbox.ru (Ilya Shmakov)</author>
+    </item>
+    <item>
+      <title>In short, I couldn’t resist and I think it turned out well</title>
+      <link>https://geminishkv.tech/blog/en/689/</link>
+      <guid isPermaLink="true">https://geminishkv.tech/blog/en/689/</guid>
+      <pubDate>Wed, 25 Nov 2026 00:00:00 GMT</pubDate>
+      <description>In short, I couldn’t resist and I think it turned out well 😅🙃</description>
+      <enclosure url="https://geminishkv.tech/img/blog/689.jpg" type="image/jpeg" length="0"/>
+      <author>shmakovis@inbox.ru (Ilya Shmakov)</author>
+    </item>
+    <item>
+      <title>Kind, dear heart,</title>
+      <link>https://geminishkv.tech/blog/en/688/</link>
+      <guid isPermaLink="true">https://geminishkv.tech/blog/en/688/</guid>
+      <pubDate>Wed, 25 Nov 2026 00:00:00 GMT</pubDate>
+      <description>Kind, dear heart, Well, have you caught up? 😅 #lol</description>
+      <enclosure url="https://geminishkv.tech/img/blog/688.jpg" type="image/jpeg" length="0"/>
+      <author>shmakovis@inbox.ru (Ilya Shmakov)</author>
+    </item>
+    <item>
+      <title>#lol</title>
+      <link>https://geminishkv.tech/blog/en/687/</link>
+      <guid isPermaLink="true">https://geminishkv.tech/blog/en/687/</guid>
+      <pubDate>Tue, 24 Nov 2026 00:00:00 GMT</pubDate>
+      <description>#lol</description>
+      <enclosure url="https://geminishkv.tech/img/hero/avatar.jpg" type="image/jpeg" length="0"/>
+      <author>shmakovis@inbox.ru (Ilya Shmakov)</author>
+    </item>
+    <item>
+      <title>Actual girl</title>
+      <link>https://geminishkv.tech/blog/en/686/</link>
+      <guid isPermaLink="true">https://geminishkv.tech/blog/en/686/</guid>
+      <pubDate>Mon, 23 Nov 2026 00:00:00 GMT</pubDate>
+      <description>Actual girl 😅🤣🫡 #lol</description>
+      <enclosure url="https://geminishkv.tech/img/blog/686.jpg" type="image/jpeg" length="0"/>
+      <author>shmakovis@inbox.ru (Ilya Shmakov)</author>
+    </item>
+    <item>
+      <title>Want to play GTA VI on PC? Hackers have already prepared an information styler for you</title>
+      <link>https://geminishkv.tech/blog/en/685/</link>
+      <guid isPermaLink="true">https://geminishkv.tech/blog/en/685/</guid>
+      <pubDate>Mon, 23 Nov 2026 00:00:00 GMT</pubDate>
+      <description>😈 Want to play GTA VI on PC? Hackers have already prepared an information styler for you — Bitdefender researchers have discovered a fake GTA6Cloud client that promises to run GTA VI on Windows via console streaming, but instead of the game, users receive malware To install, sca</description>
+      <enclosure url="https://geminishkv.tech/img/blog/685.jpg" type="image/jpeg" length="0"/>
+      <author>shmakovis@inbox.ru (Ilya Shmakov)</author>
+    </item>
+    <item>
+      <title>Well for Vibe</title>
+      <link>https://geminishkv.tech/blog/en/684/</link>
+      <guid isPermaLink="true">https://geminishkv.tech/blog/en/684/</guid>
+      <pubDate>Thu, 19 Nov 2026 00:00:00 GMT</pubDate>
+      <description>Well for Vibe 🫶🙏</description>
+      <enclosure url="https://geminishkv.tech/img/hero/avatar.jpg" type="image/jpeg" length="0"/>
+      <author>shmakovis@inbox.ru (Ilya Shmakov)</author>
+    </item>
+    <item>
+      <title>Let me share a little about one of my most important hobbies for me, namely road racing, which gave me a lot and allowed me to improve my skills and riding capabilities ;)</title>
+      <link>https://geminishkv.tech/blog/en/677/</link>
+      <guid isPermaLink="true">https://geminishkv.tech/blog/en/677/</guid>
+      <pubDate>Thu, 19 Nov 2026 00:00:00 GMT</pubDate>
+      <description>Let me share a little about one of my most important hobbies for me, namely road racing, which gave me a lot and allowed me to improve my skills and riding capabilities ;)</description>
+      <enclosure url="https://geminishkv.tech/img/blog/677.jpg" type="image/jpeg" length="0"/>
+      <author>shmakovis@inbox.ru (Ilya Shmakov)</author>
+    </item>
+    <item>
+      <title>All involved</title>
+      <link>https://geminishkv.tech/blog/en/676/</link>
+      <guid isPermaLink="true">https://geminishkv.tech/blog/en/676/</guid>
+      <pubDate>Thu, 19 Nov 2026 00:00:00 GMT</pubDate>
+      <description>All involved 🙏🫶</description>
+      <enclosure url="https://geminishkv.tech/img/blog/676.jpg" type="image/jpeg" length="0"/>
+      <author>shmakovis@inbox.ru (Ilya Shmakov)</author>
+    </item>
+    <item>
+      <title>NGINX2Root</title>
+      <link>https://geminishkv.tech/blog/en/675/</link>
+      <guid isPermaLink="true">https://geminishkv.tech/blog/en/675/</guid>
+      <pubDate>Wed, 18 Nov 2026 00:00:00 GMT</pubDate>
+      <description>NGINX2Root 5 CVEs found in nginx at once 🍺 🟣CVE-2026-123007 - Overflow in HTTP/2 WINDOW_UPDATE processing. 🟣CVE-2026-123633 - HTTP/2 and upstream proxying. 🟣CVE-2026-123634 - resolver, proxy_pass and mirror. 🟣CVE-2026-121810 - HTTP/3 and upstream. 🟣CVE-2026-113425 - mail pr</description>
+      <enclosure url="https://geminishkv.tech/img/hero/avatar.jpg" type="image/jpeg" length="0"/>
+      <author>shmakovis@inbox.ru (Ilya Shmakov)</author>
+    </item>
+    <item>
+      <title>Oh beautiful</title>
+      <link>https://geminishkv.tech/blog/en/674/</link>
+      <guid isPermaLink="true">https://geminishkv.tech/blog/en/674/</guid>
+      <pubDate>Wed, 18 Nov 2026 00:00:00 GMT</pubDate>
+      <description>Oh beautiful  #lol</description>
+      <enclosure url="https://geminishkv.tech/img/blog/674.jpg" type="image/jpeg" length="0"/>
+      <author>shmakovis@inbox.ru (Ilya Shmakov)</author>
+    </item>
+    <item>
+      <title>Fireworks, I decided that I could share a few photos from the conference</title>
+      <link>https://geminishkv.tech/blog/en/667/</link>
+      <guid isPermaLink="true">https://geminishkv.tech/blog/en/667/</guid>
+      <pubDate>Tue, 17 Nov 2026 00:00:00 GMT</pubDate>
+      <description>Fireworks, I decided that I could share a few photos from the conference 🫶 #appsec #conf #meetup #devsecops #pmcases #vulnmanagement #riskanalys #backstage</description>
+      <enclosure url="https://geminishkv.tech/img/blog/667.jpg" type="image/jpeg" length="0"/>
+      <author>shmakovis@inbox.ru (Ilya Shmakov)</author>
+    </item>
+    <item>
+      <title>Excluding and accepting information security risks without the owner and comments is a backdoor</title>
+      <link>https://geminishkv.tech/blog/en/665/</link>
+      <guid isPermaLink="true">https://geminishkv.tech/blog/en/665/</guid>
+      <pubDate>Fri, 13 Nov 2026 00:00:00 GMT</pubDate>
+      <description>🏆 Excluding and accepting information security risks without the owner and comments is a backdoor Salute, I’ll share with you some good news from yesterday’s performance. They asked their colleagues from the strategy room to help, they approached the developers, they loaded it h</description>
+      <enclosure url="https://geminishkv.tech/img/blog/665.jpg" type="image/jpeg" length="0"/>
+      <author>shmakovis@inbox.ru (Ilya Shmakov)</author>
+    </item>
+    <item>
+      <title>‼️ Hackers hijacked telecom networks across Asia to intercept SMS 2FA codes and spy on mobile users.</title>
+      <link>https://geminishkv.tech/blog/en/664/</link>
+      <guid isPermaLink="true">https://geminishkv.tech/blog/en/664/</guid>
+      <pubDate>Fri, 13 Nov 2026 00:00:00 GMT</pubDate>
+      <description>‼️ Hackers hijacked telecom networks across Asia to intercept SMS 2FA codes and spy on mobile users. A newly uncovered espionage group, SilentAir, compromised telecom equipment in at least 6 countries, targeting users primarily in Taiwan. Here&apos;s how they pulled it off: https://th</description>
+      <enclosure url="https://geminishkv.tech/img/blog/664.jpg" type="image/jpeg" length="0"/>
+      <author>shmakovis@inbox.ru (Ilya Shmakov)</author>
+    </item>
+    <item>
+      <title>Attacks on base stations (towers of telecom operators) are becoming the norm, look out for an interesting hoax - how controllable can this be?</title>
+      <link>https://geminishkv.tech/blog/en/663/</link>
+      <guid isPermaLink="true">https://geminishkv.tech/blog/en/663/</guid>
+      <pubDate>Fri, 13 Nov 2026 00:00:00 GMT</pubDate>
+      <description>Attacks on base stations (towers of telecom operators) are becoming the norm, look out for an interesting hoax - how controllable can this be?</description>
+      <enclosure url="https://geminishkv.tech/img/hero/avatar.jpg" type="image/jpeg" length="0"/>
+      <author>shmakovis@inbox.ru (Ilya Shmakov)</author>
+    </item>
+    <item>
+      <title>Serfdom was abolished in 1861, but it seems there are some nuances</title>
+      <link>https://geminishkv.tech/blog/en/662/</link>
+      <guid isPermaLink="true">https://geminishkv.tech/blog/en/662/</guid>
+      <pubDate>Fri, 13 Nov 2026 00:00:00 GMT</pubDate>
+      <description>Serfdom was abolished in 1861, but it seems there are some nuances #lol</description>
+      <enclosure url="https://geminishkv.tech/img/blog/662.jpg" type="image/jpeg" length="0"/>
+      <author>shmakovis@inbox.ru (Ilya Shmakov)</author>
+    </item>
+    <item>
+      <title>You can watch online - https://guardconf.ru/online-video</title>
+      <link>https://geminishkv.tech/blog/en/661/</link>
+      <guid isPermaLink="true">https://geminishkv.tech/blog/en/661/</guid>
+      <pubDate>Thu, 12 Nov 2026 00:00:00 GMT</pubDate>
+      <description>You can watch online - https://guardconf.ru/online-video #appsec #conf #meetup #devsecops #pmcases #vulnmanagement #riskanalys #backstage</description>
+      <enclosure url="https://geminishkv.tech/img/hero/avatar.jpg" type="image/jpeg" length="0"/>
+      <author>shmakovis@inbox.ru (Ilya Shmakov)</author>
+    </item>
+    <item>
+      <title>Fireworks,</title>
+      <link>https://geminishkv.tech/blog/en/660/</link>
+      <guid isPermaLink="true">https://geminishkv.tech/blog/en/660/</guid>
+      <pubDate>Thu, 12 Nov 2026 00:00:00 GMT</pubDate>
+      <description>Fireworks, At the base 🙃 #appsec #conf #meetup #devsecops #pmcases #vulnmanagement #riskanalys #backstage</description>
+      <enclosure url="https://geminishkv.tech/img/blog/660.jpg" type="image/jpeg" length="0"/>
+      <author>shmakovis@inbox.ru (Ilya Shmakov)</author>
+    </item>
+    <item>
+      <title>Guardconf2026</title>
+      <link>https://geminishkv.tech/blog/en/652/</link>
+      <guid isPermaLink="true">https://geminishkv.tech/blog/en/652/</guid>
+      <pubDate>Wed, 11 Nov 2026 00:00:00 GMT</pubDate>
+      <description>🏆Guardconf2026 Fireworks, Tomorrow is the guardconf2026 conference, more details on how to get here are here. I previously wrote about it here, but now I want to share some content that will arrive tomorrow #appsec #conf #meetup #devsecops #pmcases #vulnmanagement #riskanalys #b</description>
+      <enclosure url="https://geminishkv.tech/img/blog/652.jpg" type="image/jpeg" length="0"/>
+      <author>shmakovis@inbox.ru (Ilya Shmakov)</author>
+    </item>
+    <item>
+      <title>#lol</title>
+      <link>https://geminishkv.tech/blog/en/651/</link>
+      <guid isPermaLink="true">https://geminishkv.tech/blog/en/651/</guid>
+      <pubDate>Tue, 10 Nov 2026 00:00:00 GMT</pubDate>
+      <description>#lol</description>
+      <enclosure url="https://geminishkv.tech/img/blog/651.jpg" type="image/jpeg" length="0"/>
+      <author>shmakovis@inbox.ru (Ilya Shmakov)</author>
+    </item>
+    <item>
+      <title>Now we are the new Faculty of Security Systems!</title>
+      <link>https://geminishkv.tech/blog/en/650/</link>
+      <guid isPermaLink="true">https://geminishkv.tech/blog/en/650/</guid>
+      <pubDate>Mon, 09 Nov 2026 00:00:00 GMT</pubDate>
+      <description>😎 Now we are the new Faculty of Security Systems! At MSTU. N.E. Bauman issued an order to create the Faculty of Security Systems. This is an important event for our department! The new faculty included the departments PS 10 “Information Protection” and PS 8 “Information Security</description>
+      <enclosure url="https://geminishkv.tech/img/blog/650.jpg" type="image/jpeg" length="0"/>
+      <author>shmakovis@inbox.ru (Ilya Shmakov)</author>
+    </item>
+    <item>
+      <title>I shouldn&apos;t be the only one experiencing PTSD here</title>
+      <link>https://geminishkv.tech/blog/en/649/</link>
+      <guid isPermaLink="true">https://geminishkv.tech/blog/en/649/</guid>
+      <pubDate>Mon, 09 Nov 2026 00:00:00 GMT</pubDate>
+      <description>I shouldn&apos;t be the only one experiencing PTSD here #lol</description>
+      <enclosure url="https://geminishkv.tech/img/blog/649.jpg" type="image/jpeg" length="0"/>
+      <author>shmakovis@inbox.ru (Ilya Shmakov)</author>
+    </item>
+    <item>
+      <title>For architecture lovers</title>
+      <link>https://geminishkv.tech/blog/en/646/</link>
+      <guid isPermaLink="true">https://geminishkv.tech/blog/en/646/</guid>
+      <pubDate>Fri, 06 Nov 2026 00:00:00 GMT</pubDate>
+      <description>For architecture lovers 🫡</description>
+      <enclosure url="https://geminishkv.tech/img/blog/646.jpg" type="image/jpeg" length="0"/>
+      <author>shmakovis@inbox.ru (Ilya Shmakov)</author>
+    </item>
+    <item>
+      <title>cdxgen-distroless: SBOM in CI without shell and dependencies</title>
+      <link>https://geminishkv.tech/blog/en/618/</link>
+      <guid isPermaLink="true">https://geminishkv.tech/blog/en/618/</guid>
+      <pubDate>Fri, 06 Nov 2026 00:00:00 GMT</pubDate>
+      <description>😁 cdxgen-distroless: SBOM in CI without shell and dependencies Salute, I posted an image of the SBOM generator cdxgen, - distroless Like the turnip, be glad that you liked it, dear heart ;) Why do we need it? The build agent runs someone else&apos;s build code, package scripts - cdxg</description>
+      <enclosure url="https://geminishkv.tech/img/blog/618.jpg" type="image/jpeg" length="0"/>
+      <author>shmakovis@inbox.ru (Ilya Shmakov)</author>
+    </item>
+    <item>
+      <title>Healthy again</title>
+      <link>https://geminishkv.tech/blog/en/616/</link>
+      <guid isPermaLink="true">https://geminishkv.tech/blog/en/616/</guid>
+      <pubDate>Thu, 05 Nov 2026 00:00:00 GMT</pubDate>
+      <description>Healthy again  Well, as if to say again that they can only go to IBeshechka after an Indian - this is already a classic that still cannot reach people. It seems strange, but we want to save the bones, but it doesn’t work out 🙃️️️️️️ #lol</description>
+      <enclosure url="https://geminishkv.tech/img/hero/avatar.jpg" type="image/jpeg" length="0"/>
+      <author>shmakovis@inbox.ru (Ilya Shmakov)</author>
+    </item>
+    <item>
+      <title>A small reminder about https://guardconf.ru</title>
+      <link>https://geminishkv.tech/blog/en/615/</link>
+      <guid isPermaLink="true">https://geminishkv.tech/blog/en/615/</guid>
+      <pubDate>Thu, 05 Nov 2026 00:00:00 GMT</pubDate>
+      <description>🏆 A small reminder about https://guardconf.ru I&apos;ll be glad to see you 🫶🙏 #appsec #conf #meetup #devsecops #pmcases #vulnmanagement #riskanalys #backstage</description>
+      <enclosure url="https://geminishkv.tech/img/blog/615.jpg" type="image/jpeg" length="0"/>
+      <author>shmakovis@inbox.ru (Ilya Shmakov)</author>
+    </item>
+    <item>
+      <title>Fireworks,</title>
+      <link>https://geminishkv.tech/blog/en/613/</link>
+      <guid isPermaLink="true">https://geminishkv.tech/blog/en/613/</guid>
+      <pubDate>Thu, 05 Nov 2026 00:00:00 GMT</pubDate>
+      <description>🫶 Fireworks, Observe the gap with AI and how powerfully people’s production has been shaken by 10+k Bachey Well, the guy obviously put it out as requested 😅🤣😟 #lol</description>
+      <enclosure url="https://geminishkv.tech/img/blog/613.jpg" type="image/jpeg" length="0"/>
+      <author>shmakovis@inbox.ru (Ilya Shmakov)</author>
+    </item>
+    <item>
+      <title>Fireworks,</title>
+      <link>https://geminishkv.tech/blog/en/612/</link>
+      <guid isPermaLink="true">https://geminishkv.tech/blog/en/612/</guid>
+      <pubDate>Wed, 04 Nov 2026 00:00:00 GMT</pubDate>
+      <description>😁 Fireworks, Happy holiday, did you know that thanks to Minin and the second militia, the treasury was replenished with 20% taxes (1/5 of the population) for protection and repelling the Poles? Therefore, this holiday appeared and its original date was 7, and by the way, an inte</description>
+      <enclosure url="https://geminishkv.tech/img/blog/612.jpg" type="image/jpeg" length="0"/>
+      <author>shmakovis@inbox.ru (Ilya Shmakov)</author>
+    </item>
+    <item>
+      <title>Create your cdxgen image on distroless step by step</title>
+      <link>https://geminishkv.tech/blog/en/609/</link>
+      <guid isPermaLink="true">https://geminishkv.tech/blog/en/609/</guid>
+      <pubDate>Mon, 02 Nov 2026 00:00:00 GMT</pubDate>
+      <description>🏆 Create your cdxgen image on distroless step by step Salute, Let&apos;s continue the topic of the last post, but now we will look at the technical implementation Dockerfile - distroless without shell: databases by digest, dependencies by lock, build secrets outside layers • cdxgen i</description>
+      <enclosure url="https://geminishkv.tech/img/blog/609.jpg" type="image/jpeg" length="0"/>
+      <author>shmakovis@inbox.ru (Ilya Shmakov)</author>
+    </item>
+    <item>
+      <title>The official Claude Code extension on the Cursor marketplace has been replaced with a version with a backdoor</title>
+      <link>https://geminishkv.tech/blog/en/608/</link>
+      <guid isPermaLink="true">https://geminishkv.tech/blog/en/608/</guid>
+      <pubDate>Mon, 02 Nov 2026 00:00:00 GMT</pubDate>
+      <description>😈 The official Claude Code extension on the Cursor marketplace has been replaced with a version with a backdoor — A malicious version of the official Anthropic Claude Code extension was distributed through the Cursor extension marketplace for almost 12 hours, during which time a</description>
+      <enclosure url="https://geminishkv.tech/img/blog/608.jpg" type="image/jpeg" length="0"/>
+      <author>shmakovis@inbox.ru (Ilya Shmakov)</author>
+    </item>
+    <item>
+      <title>Your cdxgen image under restrictions: why and how?</title>
+      <link>https://geminishkv.tech/blog/en/607/</link>
+      <guid isPermaLink="true">https://geminishkv.tech/blog/en/607/</guid>
+      <pubDate>Fri, 30 Oct 2026 00:00:00 GMT</pubDate>
+      <description>🏆 Your cdxgen image under restrictions: why and how? Firework, Let&apos;s look at a problem today where the finished cdxgen-python312 did not pass the internal gate, because its SLES 15.6 base carries 4 Critical and 130 High on any version. But it’s kind of strange, isn’t it? 12.6.0 </description>
+      <enclosure url="https://geminishkv.tech/img/blog/607.jpg" type="image/jpeg" length="0"/>
+      <author>shmakovis@inbox.ru (Ilya Shmakov)</author>
+    </item>
+    <item>
+      <title>Official Claude Code VS Code extension compromised in a supply chain attack.</title>
+      <link>https://geminishkv.tech/blog/en/606/</link>
+      <guid isPermaLink="true">https://geminishkv.tech/blog/en/606/</guid>
+      <pubDate>Fri, 30 Oct 2026 00:00:00 GMT</pubDate>
+      <description>🚨 Official Claude Code VS Code extension compromised in a supply chain attack. Attackers injected a malicious loader into v2.1.313 to install a persistent SSH backdoor, add their SSH key, and send host data. Up to 5,000 users installed the malicious version. Read: https://thehac</description>
+      <enclosure url="https://geminishkv.tech/img/blog/606.jpg" type="image/jpeg" length="0"/>
+      <author>shmakovis@inbox.ru (Ilya Shmakov)</author>
+    </item>
+    <item>
+      <title>Our beloved balalaika opened an attack chain</title>
+      <link>https://geminishkv.tech/blog/en/603/</link>
+      <guid isPermaLink="true">https://geminishkv.tech/blog/en/603/</guid>
+      <pubDate>Fri, 30 Oct 2026 00:00:00 GMT</pubDate>
+      <description>Our beloved balalaika opened an attack chain Start researching what’s going on on your PC: For VS Code, the Claude Code plugin reported: - persistence in the system via authorized_keys, LaunchAgent on macOs and scheduled task on Windows; - reverse SSH tunnel to 134.209.82.225 #re</description>
+      <enclosure url="https://geminishkv.tech/img/blog/603.jpg" type="image/jpeg" length="0"/>
+      <author>shmakovis@inbox.ru (Ilya Shmakov)</author>
+    </item>
+    <item>
+      <title>UPD:</title>
+      <link>https://geminishkv.tech/blog/en/602/</link>
+      <guid isPermaLink="true">https://geminishkv.tech/blog/en/602/</guid>
+      <pubDate>Thu, 29 Oct 2026 00:00:00 GMT</pubDate>
+      <description>UPD:  • For the context of the bundle - https://www.cve.org/CVERecord?id=CVE-2026-111497 • And the number on the screen is https://www.cve.org/CVERecord?id=CVE-2026-42069</description>
+      <enclosure url="https://geminishkv.tech/img/hero/avatar.jpg" type="image/jpeg" length="0"/>
+      <author>shmakovis@inbox.ru (Ilya Shmakov)</author>
+    </item>
+    <item>
+      <title>Ooh, look, another beautiful thing has arrived (baiting)</title>
+      <link>https://geminishkv.tech/blog/en/601/</link>
+      <guid isPermaLink="true">https://geminishkv.tech/blog/en/601/</guid>
+      <pubDate>Thu, 29 Oct 2026 00:00:00 GMT</pubDate>
+      <description>Ooh, look, another beautiful thing has arrived (baiting) The topic of this analysis  #research #appsec</description>
+      <enclosure url="https://geminishkv.tech/img/blog/601.jpg" type="image/jpeg" length="0"/>
+      <author>shmakovis@inbox.ru (Ilya Shmakov)</author>
+    </item>
+    <item>
+      <title>A little cuteness</title>
+      <link>https://geminishkv.tech/blog/en/600/</link>
+      <guid isPermaLink="true">https://geminishkv.tech/blog/en/600/</guid>
+      <pubDate>Wed, 28 Oct 2026 00:00:00 GMT</pubDate>
+      <description>A little cuteness 🙃</description>
+      <enclosure url="https://geminishkv.tech/img/blog/600.jpg" type="image/jpeg" length="0"/>
+      <author>shmakovis@inbox.ru (Ilya Shmakov)</author>
+    </item>
+    <item>
+      <title>Fireworks,</title>
+      <link>https://geminishkv.tech/blog/en/599/</link>
+      <guid isPermaLink="true">https://geminishkv.tech/blog/en/599/</guid>
+      <pubDate>Tue, 27 Oct 2026 00:00:00 GMT</pubDate>
+      <description>Fireworks,  Dear heart, a little for the mood, listen - it really drives me 🫶🙃 Link</description>
+      <enclosure url="https://geminishkv.tech/img/blog/599.jpg" type="image/jpeg" length="0"/>
+      <author>shmakovis@inbox.ru (Ilya Shmakov)</author>
+    </item>
+    <item>
+      <title>Stalking meme</title>
+      <link>https://geminishkv.tech/blog/en/598/</link>
+      <guid isPermaLink="true">https://geminishkv.tech/blog/en/598/</guid>
+      <pubDate>Mon, 26 Oct 2026 00:00:00 GMT</pubDate>
+      <description>Stalking meme #lol</description>
+      <enclosure url="https://geminishkv.tech/img/blog/598.jpg" type="image/jpeg" length="0"/>
+      <author>shmakovis@inbox.ru (Ilya Shmakov)</author>
+    </item>
+    <item>
+      <title>AppSec &amp; DevSecOps</title>
+      <link>https://geminishkv.tech/blog/en/596/</link>
+      <guid isPermaLink="true">https://geminishkv.tech/blog/en/596/</guid>
+      <pubDate>Fri, 23 Oct 2026 00:00:00 GMT</pubDate>
+      <description>🙃 #lol</description>
+      <enclosure url="https://geminishkv.tech/img/blog/596.jpg" type="image/jpeg" length="0"/>
+      <author>shmakovis@inbox.ru (Ilya Shmakov)</author>
+    </item>
+    <item>
+      <title>I don&apos;t understand</title>
+      <link>https://geminishkv.tech/blog/en/592/</link>
+      <guid isPermaLink="true">https://geminishkv.tech/blog/en/592/</guid>
+      <pubDate>Fri, 23 Oct 2026 00:00:00 GMT</pubDate>
+      <description>I don&apos;t understand 🌚</description>
+      <enclosure url="https://geminishkv.tech/img/blog/592.jpg" type="image/jpeg" length="0"/>
+      <author>shmakovis@inbox.ru (Ilya Shmakov)</author>
+    </item>
+    <item>
+      <title>PHP2Shell - from big headlines to practical use</title>
+      <link>https://geminishkv.tech/blog/en/591/</link>
+      <guid isPermaLink="true">https://geminishkv.tech/blog/en/591/</guid>
+      <pubDate>Thu, 22 Oct 2026 00:00:00 GMT</pubDate>
+      <description>🧪 PHP2Shell - from big headlines to practical use After the disclosure of PHP2Shell, the media started talking about massive hacking of PHP servers. However, the presence of a critical vulnerability does not mean that there is a universal and stable RCE exploit for it. We analyz</description>
+      <enclosure url="https://geminishkv.tech/img/blog/591.jpg" type="image/jpeg" length="0"/>
+      <author>shmakovis@inbox.ru (Ilya Shmakov)</author>
+    </item>
+    <item>
+      <title>Right there in the furnace</title>
+      <link>https://geminishkv.tech/blog/en/590/</link>
+      <guid isPermaLink="true">https://geminishkv.tech/blog/en/590/</guid>
+      <pubDate>Thu, 22 Oct 2026 00:00:00 GMT</pubDate>
+      <description>Right there in the furnace 😅</description>
+      <enclosure url="https://geminishkv.tech/img/hero/avatar.jpg" type="image/jpeg" length="0"/>
+      <author>shmakovis@inbox.ru (Ilya Shmakov)</author>
+    </item>
+    <item>
+      <title>️ PHP2Shell: Two Unpatched Critical PHP RCE Flaws (CVSS 9.2) Trigger Emergency Security Alert ️</title>
+      <link>https://geminishkv.tech/blog/en/588/</link>
+      <guid isPermaLink="true">https://geminishkv.tech/blog/en/588/</guid>
+      <pubDate>Thu, 22 Oct 2026 00:00:00 GMT</pubDate>
+      <description>🖋️ PHP2Shell: Two Unpatched Critical PHP RCE Flaws (CVSS 9.2) Trigger Emergency Security Alert 🖋️ This story is developing and was written before PHP&apos;s scheduled 1400 UTC release on October 21. Once the release is out, the affected and fixed versions below are confirmed by the </description>
+      <enclosure url="https://geminishkv.tech/img/hero/avatar.jpg" type="image/jpeg" length="0"/>
+      <author>shmakovis@inbox.ru (Ilya Shmakov)</author>
+    </item>
+    <item>
+      <title>Fireworks,</title>
+      <link>https://geminishkv.tech/blog/en/587/</link>
+      <guid isPermaLink="true">https://geminishkv.tech/blog/en/587/</guid>
+      <pubDate>Thu, 22 Oct 2026 00:00:00 GMT</pubDate>
+      <description>😅 Fireworks,  Does the day start with a roast? Who frantically went to look at php versions in projects, Docker builds and infra?  “Run, my children” (c) In fact, this is really painful for sales, since many people wrap versions on a VM and run them. So pay attention to this sto</description>
+      <enclosure url="https://geminishkv.tech/img/hero/avatar.jpg" type="image/jpeg" length="0"/>
+      <author>shmakovis@inbox.ru (Ilya Shmakov)</author>
+    </item>
+    <item>
+      <title>Dear God, we pass it on to ours</title>
+      <link>https://geminishkv.tech/blog/en/584/</link>
+      <guid isPermaLink="true">https://geminishkv.tech/blog/en/584/</guid>
+      <pubDate>Wed, 21 Oct 2026 00:00:00 GMT</pubDate>
+      <description>Dear God, we pass it on to ours  #lol</description>
+      <enclosure url="https://geminishkv.tech/img/blog/584.jpg" type="image/jpeg" length="0"/>
+      <author>shmakovis@inbox.ru (Ilya Shmakov)</author>
+    </item>
+    <item>
+      <title>PS: I thought I would do some stuffing with interesting notes that you may not know (most likely) when I’m overloaded or can’t make a quality technopost.</title>
+      <link>https://geminishkv.tech/blog/en/583/</link>
+      <guid isPermaLink="true">https://geminishkv.tech/blog/en/583/</guid>
+      <pubDate>Tue, 20 Oct 2026 00:00:00 GMT</pubDate>
+      <description>PS: I thought I would do some stuffing with interesting notes that you may not know (most likely) when I’m overloaded or can’t make a quality technopost. So if you want it like that, like it, I’ll be pleased to know that it’s valuable to you, hugs 🫶🙏</description>
+      <enclosure url="https://geminishkv.tech/img/hero/avatar.jpg" type="image/jpeg" length="0"/>
+      <author>shmakovis@inbox.ru (Ilya Shmakov)</author>
+    </item>
+    <item>
+      <title>So, offtopic, but still, when we talk about legal entities and their interaction for business, we often encounter the problem of the legal justification for the processing and transfer of personal data.</title>
+      <link>https://geminishkv.tech/blog/en/582/</link>
+      <guid isPermaLink="true">https://geminishkv.tech/blog/en/582/</guid>
+      <pubDate>Tue, 20 Oct 2026 00:00:00 GMT</pubDate>
+      <description>So, offtopic, but still, when we talk about legal entities and their interaction for business, we often encounter the problem of the legal justification for the processing and transfer of personal data. Few people know that there are restrictions on applications for registration </description>
+      <enclosure url="https://geminishkv.tech/img/hero/avatar.jpg" type="image/jpeg" length="0"/>
+      <author>shmakovis@inbox.ru (Ilya Shmakov)</author>
+    </item>
+    <item>
+      <title>“My eyes got dark”</title>
+      <link>https://geminishkv.tech/blog/en/581/</link>
+      <guid isPermaLink="true">https://geminishkv.tech/blog/en/581/</guid>
+      <pubDate>Tue, 20 Oct 2026 00:00:00 GMT</pubDate>
+      <description>“My eyes got dark” #lol PS: soon there will be a very good quality release</description>
+      <enclosure url="https://geminishkv.tech/img/blog/581.jpg" type="image/jpeg" length="0"/>
+      <author>shmakovis@inbox.ru (Ilya Shmakov)</author>
+    </item>
+    <item>
+      <title>Current news for today in information security</title>
+      <link>https://geminishkv.tech/blog/en/580/</link>
+      <guid isPermaLink="true">https://geminishkv.tech/blog/en/580/</guid>
+      <pubDate>Mon, 19 Oct 2026 00:00:00 GMT</pubDate>
+      <description>Current news for today in information security #lol</description>
+      <enclosure url="https://geminishkv.tech/img/blog/580.jpg" type="image/jpeg" length="0"/>
+      <author>shmakovis@inbox.ru (Ilya Shmakov)</author>
+    </item>
+    <item>
+      <title>️️️️️️️At Moscow State Technical University named after. N.E. Bauman will create a faculty of information security</title>
+      <link>https://geminishkv.tech/blog/en/579/</link>
+      <guid isPermaLink="true">https://geminishkv.tech/blog/en/579/</guid>
+      <pubDate>Fri, 16 Oct 2026 00:00:00 GMT</pubDate>
+      <description>❗️️️️️️️At Moscow State Technical University named after. N.E. Bauman will create a faculty of information security October 15 at MSTU. N.E. Bauman, a meeting of the Academic Council was held with the participation of the Minister of Science and Higher Education of the Russian Fe</description>
+      <enclosure url="https://geminishkv.tech/img/blog/579.jpg" type="image/jpeg" length="0"/>
+      <author>shmakovis@inbox.ru (Ilya Shmakov)</author>
+    </item>
+    <item>
+      <title>Well, for the mood</title>
+      <link>https://geminishkv.tech/blog/en/578/</link>
+      <guid isPermaLink="true">https://geminishkv.tech/blog/en/578/</guid>
+      <pubDate>Fri, 16 Oct 2026 00:00:00 GMT</pubDate>
+      <description>Well, for the mood  #lol</description>
+      <enclosure url="https://geminishkv.tech/img/blog/578.jpg" type="image/jpeg" length="0"/>
+      <author>shmakovis@inbox.ru (Ilya Shmakov)</author>
+    </item>
+    <item>
+      <title>Fireworks,</title>
+      <link>https://geminishkv.tech/blog/en/577/</link>
+      <guid isPermaLink="true">https://geminishkv.tech/blog/en/577/</guid>
+      <pubDate>Fri, 16 Oct 2026 00:00:00 GMT</pubDate>
+      <description>Fireworks, Dear heart, I just want to remind you that on this day, as always, is the best 🫶🙃</description>
+      <enclosure url="https://geminishkv.tech/img/hero/avatar.jpg" type="image/jpeg" length="0"/>
+      <author>shmakovis@inbox.ru (Ilya Shmakov)</author>
+    </item>
+    <item>
+      <title>Just &quot;shhh&quot;</title>
+      <link>https://geminishkv.tech/blog/en/576/</link>
+      <guid isPermaLink="true">https://geminishkv.tech/blog/en/576/</guid>
+      <pubDate>Tue, 13 Oct 2026 00:00:00 GMT</pubDate>
+      <description>Just &quot;shhh&quot; #lol</description>
+      <enclosure url="https://geminishkv.tech/img/blog/576.jpg" type="image/jpeg" length="0"/>
+      <author>shmakovis@inbox.ru (Ilya Shmakov)</author>
+    </item>
     <item>
       <title>crests simply don’t know that in order to create inconvenience for Russians on the Internet, they need to bomb the Netherlands.</title>
       <link>https://geminishkv.tech/blog/en/575/</link>
@@ -58,6 +715,15 @@
       <pubDate>Fri, 09 Oct 2026 00:00:00 GMT</pubDate>
       <description>Salute,  I once wrote about an interesting game, for some reason the actual thing came to mind 😅🤣 #lol</description>
       <enclosure url="https://geminishkv.tech/img/blog/564.jpg" type="image/jpeg" length="0"/>
+      <author>shmakovis@inbox.ru (Ilya Shmakov)</author>
+    </item>
+    <item>
+      <title>Fireworks,</title>
+      <link>https://geminishkv.tech/blog/en/563/</link>
+      <guid isPermaLink="true">https://geminishkv.tech/blog/en/563/</guid>
+      <pubDate>Thu, 08 Oct 2026 00:00:00 GMT</pubDate>
+      <description>😅Fireworks,  A little something new in PD, as well as toys with modifications of their own and/or other people’s photos, I had some guys at one of the conferences running a photo like this, so here it is: AI content with images of Russians without legal basis was recognized as a</description>
+      <enclosure url="https://geminishkv.tech/img/blog/563.jpg" type="image/jpeg" length="0"/>
       <author>shmakovis@inbox.ru (Ilya Shmakov)</author>
     </item>
     <item>

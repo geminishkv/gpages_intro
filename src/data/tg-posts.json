@@ -1,117 +1,185 @@
 {
-  "subscribers": 375,
+  "subscribers": 374,
   "posts": [
+    {
+      "id": "720",
+      "text": "Ух, утреннее 🤣\n\n#lol",
+      "date": "2026-12-19",
+      "url": "https://t.me/appsecta/720",
+      "views": 72,
+      "tags": [
+        "lol"
+      ],
+      "image": "/img/blog/720.jpg",
+      "text_en": "Wow, morning 🤣\n\n#lol"
+    },
+    {
+      "id": "719",
+      "text": "Родное сердце, короче, ну ты понимаешь 🫡😅🫶\n\n#lol",
+      "date": "2026-12-18",
+      "url": "https://t.me/appsecta/719",
+      "views": 89,
+      "tags": [
+        "lol"
+      ],
+      "image": "/img/blog/719.jpg",
+      "text_en": "Dear heart, in short, you understand 🫡😅🫶\n\n#lol"
+    },
+    {
+      "id": "714",
+      "text": "Мне тут подкатили стикерпак подходящий для ситуаций любого рода в рабочий день 😅🙃\n\nДелюсь по братски \n\n#lol",
+      "date": "2026-12-17",
+      "url": "https://t.me/appsecta/714",
+      "views": 94,
+      "tags": [
+        "lol"
+      ],
+      "text_en": "They gave me a sticker pack suitable for any kind of situation on a working day 😅🙃\n\nI share brotherly \n\n#lol"
+    },
+    {
+      "id": "713",
+      "text": "#lol",
+      "date": "2026-12-16",
+      "url": "https://t.me/appsecta/713",
+      "views": 114,
+      "tags": [
+        "lol"
+      ],
+      "image": "/img/blog/713.jpg",
+      "text_en": "#lol"
+    },
+    {
+      "id": "712",
+      "text": "🚨 Mailbird confirms malware was hidden in some official Windows installers and in-app updates for its Mailbird Next email client.\n\nBoth clean and infected copies carried the same version number — 4.38.2.\n\nHow to check if your PC was affected → https://thehackernews.com/2026/12/malware-found-in-official-mailbird.html",
+      "date": "2026-12-14",
+      "url": "https://t.me/appsecta/712",
+      "views": 133,
+      "tags": [],
+      "image": "/img/blog/712.jpg",
+      "text_en": "🚨 Mailbird confirms malware was hidden in some official Windows installers and in-app updates for its Mailbird Next email client.\n\nBoth clean and infected copies carried the same version number — 4.38.2.\n\nHow to check if your PC was affected → https://thehackernews.com/2026/12/malware-found-in-official-mailbird.html"
+    },
     {
       "id": "711",
       "text": "hotd0g\n\nНа GitHub слили 0day-эксплоит для iOS, который позволяет приложениям обходить песочницу и читать ваши данные без разрешения.\n\nЗаявлен доступ на чтение и запись к файлам в директориях Containers, Media и Library. На практике это означает, что сейчас любое приложение может незаметно прочитать ваши переписки (если локальная бд не зашифрована), слить фотографии, скопировать документы или подменить данные других приложений.\n\nСамое интересное — исследователь сообщил Apple об уязвимости ещё 24 июля. Спустя почти пять месяцев ему так никто и не ответил. При этом фикса до сих пор нет, а диапазон уязвимых версий охватывает более 5 лет (от iOS 15.0 до последней 27.3)",
       "date": "2026-12-12",
       "url": "https://t.me/appsecta/711",
-      "views": 76,
-      "tags": []
+      "views": 147,
+      "tags": [],
+      "text_en": "hotd0g\n\nA 0day exploit for iOS has been leaked to GitHub, allowing apps to bypass the sandbox and read your data without permission.\nRead and write access to files in the Containers, Media and Library directories is claimed. In practice, this means that now any application can quietly read your correspondence (if the local database is not encrypted), leak photos, copy documents, or replace the data of other applications.\nThe most interesting thing is that the researcher informed Apple about the vulnerability on July 24th. Almost five months later, no one has answered him. At the same time, there is still no fix, and the range of vulnerable versions covers more than 5 years (from iOS 15.0 to the latest 27.3)"
     },
     {
       "id": "710",
       "text": "Ну и под конец рабочего дня приятные и очень милые подгоны от коллег, - это всегда ценно 🫶🙏\n\nКлассных выходных, обнял приподнял родное сердце \n\nСкоро будем возвращаться в техничку, пока разрываюсь максимально 🙃\n\n#specialty #course",
       "date": "2026-12-11",
       "url": "https://t.me/appsecta/710",
-      "views": 95,
+      "views": 139,
       "tags": [
         "specialty",
         "course"
       ],
-      "image": "/img/blog/710.jpg"
+      "image": "/img/blog/710.jpg",
+      "text_en": "Well, at the end of the working day, pleasant and very nice encouragements from colleagues are always valuable 🫶🙏\n\nHave a great weekend, hugged and lifted my dear heart\nWe’ll be returning to the technical room soon, while I’m torn as much as possible 🙃\n\n#specialty #course"
     },
     {
       "id": "709",
       "text": "Когда подходишь с умом к делу 🙃\n\n#lol",
       "date": "2026-12-11",
       "url": "https://t.me/appsecta/709",
-      "views": 101,
+      "views": 134,
       "tags": [
         "lol"
       ],
-      "image": "/img/blog/709.jpg"
+      "image": "/img/blog/709.jpg",
+      "text_en": "When you approach business wisely 🙃\n\n#lol"
     },
     {
       "id": "708",
       "text": "Помни, что не только намек это, но и важное напоминание для тебя 🫶🙏",
       "date": "2026-12-09",
       "url": "https://t.me/appsecta/708",
-      "views": 126,
+      "views": 162,
       "tags": [],
-      "image": "/img/blog/708.jpg"
+      "image": "/img/blog/708.jpg",
+      "text_en": "Remember that this is not only a hint, but also an important reminder for you 🫶🙏"
     },
     {
       "id": "707",
       "text": "«Памагите» (с)\n\n#lol",
       "date": "2026-12-09",
       "url": "https://t.me/appsecta/707",
-      "views": 137,
+      "views": 173,
       "tags": [
         "lol"
       ],
-      "image": "/img/blog/707.jpg"
+      "image": "/img/blog/707.jpg",
+      "text_en": "\"Pamagite\" (c)\n\n#lol"
     },
     {
       "id": "706",
       "text": "Декабрьский Microsoft Patch Tuesday - 1327 уязвимостей. Что ж, будем посмотреть... 🙄\n\n@avleonovlive",
       "date": "2026-12-08",
       "url": "https://t.me/appsecta/706",
-      "views": 127,
+      "views": 167,
       "tags": [],
-      "image": "/img/blog/706.jpg"
+      "image": "/img/blog/706.jpg",
+      "text_en": "December Microsoft Patch Tuesday - 1327 vulnerabilities. Well, we'll see... 🙄\n\n@avleonovlive"
     },
     {
       "id": "705",
       "text": "🤣🤣🤣\n\n#lol",
       "date": "2026-12-08",
       "url": "https://t.me/appsecta/705",
-      "views": 149,
+      "views": 168,
       "tags": [
         "lol"
       ],
-      "image": "/img/blog/705.jpg"
+      "image": "/img/blog/705.jpg",
+      "text_en": "🤣🤣🤣\n\n#lol"
     },
     {
       "id": "704",
       "text": "77% российских компаний планируют усилить кибербезопасность в 2027 году. \n\n🛡️ «Лаборатория Касперского» выделила пять основных тенденций, которые будут определять развитие корпоративной кибербезопасности в 2027 году. В основу прогноза легли результаты опроса 1800 сотрудников компаний из разных стран, в том числе России. Об этом сообщает CNews.\n\n🔹 Рост роли кибербезопасности в бизнесе. Компании будут чаще привлекать ИБ-специалистов на этапе планирования технологических проектов и заранее закладывать расходы на защиту в бюджет.\n\n🔹 Развитие кадрового потенциала. В 2026 году 74% российских компаний увеличили бюджет на информационную безопасность. Среди основных причин — расширение команд и обучение сотрудников.\n\n🔹 Рост спроса на платформенные решения. При выборе ИБ-инструментов компании будут уделять больше внимания их совместимости и возможности объединения данных из разных систем.\n\n🔹 Безопасное внедрение ИИ. Особое внимание бизнес будет уделять защите корпоративных данных при использовании нейросетей и предотвращению рисков, связанных с теневым ИИ.\n\n🔹 Переход от внедрения ИИ к управлению его использованием. Компании будут формировать перечни разрешённых инструментов, разграничивать права доступа и устанавливать правила работы с конфиденциальными данными.",
       "date": "2026-12-07",
       "url": "https://t.me/appsecta/704",
-      "views": 151,
-      "tags": []
+      "views": 167,
+      "tags": [],
+      "text_en": "77% of Russian companies plan to strengthen cybersecurity in 2027.\n🛡️ Kaspersky Lab has identified five main trends that will determine the development of corporate cybersecurity in 2027. The forecast was based on the results of a survey of 1,800 company employees from different countries, including Russia. CNews reports this.\n🔹 Growing role of cybersecurity in business. Companies will more often involve information security specialists at the planning stage of technology projects and budget for protection costs in advance.\n🔹 Development of human resources. In 2026, 74% of Russian companies increased their information security budget. The main reasons include expanding teams and training employees.\n🔹 Growing demand for platform solutions. When choosing information security tools, companies will pay more attention to their compatibility and the ability to combine data from different systems.\n🔹 Safe implementation of AI. Businesses will pay special attention to protecting corporate data when using neural networks and preventing risks associated with shadow AI.\n🔹 The transition from introducing AI to managing its use. Companies will create lists of permitted tools, differentiate access rights and establish rules for working with confidential data."
     },
     {
       "id": "698",
       "text": "Доброе утро, родное сердце, давай глянем на типичные отмазки \n\n#lol",
       "date": "2026-12-03",
       "url": "https://t.me/appsecta/698",
-      "views": 178,
+      "views": 187,
       "tags": [
         "lol"
       ],
-      "image": "/img/blog/698.jpg"
+      "image": "/img/blog/698.jpg",
+      "text_en": "Good morning, dear heart, let's look at typical excuses \n\n#lol"
     },
     {
       "id": "697",
       "text": "Кстати, \"наша\" релизнула пушку, которая актуальна будет в подарок своей. Вот тут почекай\n\n#lol",
       "date": "2026-12-02",
       "url": "https://t.me/appsecta/697",
-      "views": 191,
+      "views": 221,
       "tags": [
         "lol"
       ],
-      "image": "/img/blog/697.jpg"
+      "image": "/img/blog/697.jpg",
+      "text_en": "By the way, “our” released a gun that would be useful as a gift for someone else. Check here\n\n#lol"
     },
     {
       "id": "696",
       "text": "К новому году готов\n\n#lol",
       "date": "2026-12-02",
       "url": "https://t.me/appsecta/696",
-      "views": 164,
+      "views": 189,
       "tags": [
         "lol"
       ],
-      "image": "/img/blog/696.jpg"
+      "image": "/img/blog/696.jpg",
+      "text_en": "Ready for the new year\n\n#lol"
     },
     {
       "id": "695",
@@ -122,7 +190,8 @@
       "tags": [
         "lol"
       ],
-      "image": "/img/blog/695.jpg"
+      "image": "/img/blog/695.jpg",
+      "text_en": "#lol"
     },
     {
       "id": "694",
@@ -133,7 +202,8 @@
       "tags": [
         "lol"
       ],
-      "image": "/img/blog/694.jpg"
+      "image": "/img/blog/694.jpg",
+      "text_en": "The Thanksgiving holiday describes the feeling 😅🤣\n\n#lol"
     },
     {
       "id": "693",
@@ -146,7 +216,8 @@
         "tor",
         "security"
       ],
-      "image": "/img/blog/693.jpg"
+      "image": "/img/blog/693.jpg",
+      "text_en": "🌐 TORTILLA with onions...\n• Researchers from Calif rolled out an interesting study a few hours ago, in which they described the technical details of a 1-click vulnerability in Tor Browser, which allows you to de-anonymize users and reveal their real IP address.\n➡️ https://calif.io/research/tortilla-with-onion\n\n#Research #Tor #Security"
     },
     {
       "id": "691",
@@ -162,7 +233,8 @@
         "specialty",
         "course"
       ],
-      "image": "/img/blog/691.jpg"
+      "image": "/img/blog/691.jpg",
+      "text_en": "By the way, the All-Russian secure development competition is taking place here in Ekata (Ekaterinburg) on ​​the basis of the Ural Cybersecurity Festival.\nI was invited to take part in the jury, to look at the current development and selection of participants. It’s nice when people from the Urals return to their native countrymen (yes, I’m from the Urals, but shhh).\nMotto of the event\n\nKnow the threats. Know how to defend yourself. Live in a safe digital world\nBut it’s true, at the festival you can get to know our work from the inside: ask an expert a question, understand digital traces, take a quest or test your team in a competition to analyze and protect the software that is being cut.\nAn example of a task for the final of a competition on safe development\n\n1. Find software vulnerabilities (4 different applications)\n2. Close vulnerabilities and write remediation\n3. Integrate tools into the pipeline and describe the processes: static, compositional, search for secrets, dynamic analysis\n4. Write rules to reduce false positives in tool reports\n5. Develop a secure infrastructure configuration (RBAC, Secret management, dependency management, gitlab/nexus hardening, deploy process)\n6. Writing a RBPO policy describing the built-in secure development process\n\nI am attaching the program below, it will be interesting 🙃\n\n#appsec #devsecops #meetup #conf #specialty #course"
     },
     {
       "id": "690",
@@ -173,7 +245,8 @@
       "tags": [
         "lol"
       ],
-      "image": "/img/blog/690.jpg"
+      "image": "/img/blog/690.jpg",
+      "text_en": "Marketing at the “lots of salmon” level\n\nIs it possible for “leather” people? \n\n#lol"
     },
     {
       "id": "689",
@@ -182,7 +255,8 @@
       "url": "https://t.me/appsecta/689",
       "views": 177,
       "tags": [],
-      "image": "/img/blog/689.jpg"
+      "image": "/img/blog/689.jpg",
+      "text_en": "In short, I couldn’t resist and I think it turned out well 😅🙃"
     },
     {
       "id": "688",
@@ -193,7 +267,8 @@
       "tags": [
         "lol"
       ],
-      "image": "/img/blog/688.jpg"
+      "image": "/img/blog/688.jpg",
+      "text_en": "Kind, dear heart,\nWell, have you caught up? 😅\n\n#lol"
     },
     {
       "id": "687",
@@ -203,7 +278,8 @@
       "views": 176,
       "tags": [
         "lol"
-      ]
+      ],
+      "text_en": "#lol"
     },
     {
       "id": "686",
@@ -214,7 +290,8 @@
       "tags": [
         "lol"
       ],
-      "image": "/img/blog/686.jpg"
+      "image": "/img/blog/686.jpg",
+      "text_en": "Actual girl 😅🤣🫡\n\n#lol"
     },
     {
       "id": "685",
@@ -227,7 +304,8 @@
         "game",
         "clickfix"
       ],
-      "image": "/img/blog/685.jpg"
+      "image": "/img/blog/685.jpg",
+      "text_en": "😈 Want to play GTA VI on PC? Hackers have already prepared an information styler for you\n— Bitdefender researchers have discovered a fake GTA6Cloud client that promises to run GTA VI on Windows via console streaming, but instead of the game, users receive malware\nTo install, scammers offer to download a ZIP archive or run a command via Win+R and PowerShell. The second method uses the ClickFix technique, when the victim personally launches a malicious script\nAfter installation, the program shows a GTA VI trailer, creating the illusion of a working client. Meanwhile, a chain of infection is started in the system using DLL Sideloading and the injection of malicious code into legitimate Windows processes.\nThe final load is an information stealer in Rust, capable of stealing passwords, cookies, authorization tokens, Discord and Steam data, crypto wallets, and even developer API keys.\nThe malware can also take screenshots, read the clipboard, and attach itself to the system through startup.\n\n➡️https://www.securitylab.ru/news/584160.php\n\n#News #Game #ClickFix // @nsis // max.ru/nsis"
     },
     {
       "id": "684",
@@ -235,7 +313,8 @@
       "date": "2026-11-19",
       "url": "https://t.me/appsecta/684",
       "views": 183,
-      "tags": []
+      "tags": [],
+      "text_en": "Well for Vibe 🫶🙏"
     },
     {
       "id": "677",
@@ -244,7 +323,8 @@
       "url": "https://t.me/appsecta/677",
       "views": 178,
       "tags": [],
-      "image": "/img/blog/677.jpg"
+      "image": "/img/blog/677.jpg",
+      "text_en": "Let me share a little about one of my most important hobbies for me, namely road racing, which gave me a lot and allowed me to improve my skills and riding capabilities ;)"
     },
     {
       "id": "676",
@@ -253,7 +333,8 @@
       "url": "https://t.me/appsecta/676",
       "views": 155,
       "tags": [],
-      "image": "/img/blog/676.jpg"
+      "image": "/img/blog/676.jpg",
+      "text_en": "All involved 🙏🫶"
     },
     {
       "id": "675",
@@ -261,7 +342,8 @@
       "date": "2026-11-18",
       "url": "https://t.me/appsecta/675",
       "views": 154,
-      "tags": []
+      "tags": [],
+      "text_en": "NGINX2Root\n\n5 CVEs found in nginx at once 🍺\n\n🟣CVE-2026-123007 - Overflow in HTTP/2 WINDOW_UPDATE processing.\n🟣CVE-2026-123633 - HTTP/2 and upstream proxying.\n🟣CVE-2026-123634 - resolver, proxy_pass and mirror.\n🟣CVE-2026-121810 - HTTP/3 and upstream.\n🟣CVE-2026-113425 - mail proxy and auth_http.\n\n➡️Unauth RCE PoC\n\n💫 @pentestnotes"
     },
     {
       "id": "674",
@@ -272,7 +354,8 @@
       "tags": [
         "lol"
       ],
-      "image": "/img/blog/674.jpg"
+      "image": "/img/blog/674.jpg",
+      "text_en": "Oh beautiful \n\n#lol"
     },
     {
       "id": "667",
@@ -290,7 +373,8 @@
         "riskanalys",
         "кулуарка"
       ],
-      "image": "/img/blog/667.jpg"
+      "image": "/img/blog/667.jpg",
+      "text_en": "Fireworks, I decided that I could share a few photos from the conference 🫶\n\n#appsec #conf #meetup #devsecops #pmcases #vulnmanagement #riskanalys #backstage"
     },
     {
       "id": "665",
@@ -308,7 +392,8 @@
         "riskanalys",
         "кулуарка"
       ],
-      "image": "/img/blog/665.jpg"
+      "image": "/img/blog/665.jpg",
+      "text_en": "🏆 Excluding and accepting information security risks without the owner and comments is a backdoor\n\nSalute,\nI’ll share with you some good news from yesterday’s performance.\nThey asked their colleagues from the strategy room to help, they approached the developers, they loaded it hard, it was difficult - but he couldn’t help but help the guys?\nTake a look, I think it will be useful for you in tuning exceptions and working with information security risks\n\n#appsec #conf #meetup #devsecops #pmcases #vulnmanagement #riskanalys #backstage"
     },
     {
       "id": "664",
@@ -317,7 +402,8 @@
       "url": "https://t.me/appsecta/664",
       "views": 99,
       "tags": [],
-      "image": "/img/blog/664.jpg"
+      "image": "/img/blog/664.jpg",
+      "text_en": "‼️ Hackers hijacked telecom networks across Asia to intercept SMS 2FA codes and spy on mobile users.\n\nA newly uncovered espionage group, SilentAir, compromised telecom equipment in at least 6 countries, targeting users primarily in Taiwan.\n\nHere's how they pulled it off: https://thehackernews.com/2026/11/silentair-hijacks-asian-telecom.html"
     },
     {
       "id": "663",
@@ -325,7 +411,8 @@
       "date": "2026-11-13",
       "url": "https://t.me/appsecta/663",
       "views": 93,
-      "tags": []
+      "tags": [],
+      "text_en": "Attacks on base stations (towers of telecom operators) are becoming the norm, look out for an interesting hoax - how controllable can this be?"
     },
     {
       "id": "662",
@@ -336,7 +423,8 @@
       "tags": [
         "lol"
       ],
-      "image": "/img/blog/662.jpg"
+      "image": "/img/blog/662.jpg",
+      "text_en": "Serfdom was abolished in 1861, but it seems there are some nuances\n\n#lol"
     },
     {
       "id": "661",
@@ -353,7 +441,8 @@
         "vulnmanagement",
         "riskanalys",
         "кулуарка"
-      ]
+      ],
+      "text_en": "You can watch online - https://guardconf.ru/online-video\n\n#appsec #conf #meetup #devsecops #pmcases #vulnmanagement #riskanalys #backstage"
     },
     {
       "id": "660",
@@ -371,7 +460,8 @@
         "riskanalys",
         "кулуарка"
       ],
-      "image": "/img/blog/660.jpg"
+      "image": "/img/blog/660.jpg",
+      "text_en": "Fireworks,\nAt the base 🙃\n\n#appsec #conf #meetup #devsecops #pmcases #vulnmanagement #riskanalys #backstage"
     },
     {
       "id": "652",
@@ -389,7 +479,8 @@
         "riskanalys",
         "кулуарка"
       ],
-      "image": "/img/blog/652.jpg"
+      "image": "/img/blog/652.jpg",
+      "text_en": "🏆Guardconf2026\n\nFireworks,\nTomorrow is the guardconf2026 conference, more details on how to get here are here.\n\nI previously wrote about it here, but now I want to share some content that will arrive tomorrow\n#appsec #conf #meetup #devsecops #pmcases #vulnmanagement #riskanalys #backstage"
     },
     {
       "id": "651",
@@ -400,7 +491,8 @@
       "tags": [
         "lol"
       ],
-      "image": "/img/blog/651.jpg"
+      "image": "/img/blog/651.jpg",
+      "text_en": "#lol"
     },
     {
       "id": "650",
@@ -411,7 +503,8 @@
       "tags": [
         "иу10_важное"
       ],
-      "image": "/img/blog/650.jpg"
+      "image": "/img/blog/650.jpg",
+      "text_en": "😎 Now we are the new Faculty of Security Systems!\nAt MSTU. N.E. Bauman issued an order to create the Faculty of Security Systems. This is an important event for our department!\nThe new faculty included the departments PS 10 “Information Protection” and PS 8 “Information Security”. Behind this lies years of work by teachers, scientific research, student projects, collaboration with industry and practical training of future engineers.\n❗️️ Ekaterina Vaits, candidate of technical sciences, associate professor, deputy head of the department PS10 “Information Security”, deputy director of the Russian Scientific Research Center “Security” of MSTU named after. N.E. Bauman. Ekaterina Viktorovna has been training information security specialists, developing educational programs, scientific work and cooperation with industrial partners for many years.\n👏 Congratulations to everyone on the creation of a new faculty!\nThere is a lot of work ahead, new tasks and opportunities for the development of our engineering school. Both students and teachers of PS10 are an important part of it.\n\n#IU10_important"
     },
     {
       "id": "649",
@@ -422,7 +515,8 @@
       "tags": [
         "lol"
       ],
-      "image": "/img/blog/649.jpg"
+      "image": "/img/blog/649.jpg",
+      "text_en": "I shouldn't be the only one experiencing PTSD here\n\n#lol"
     },
     {
       "id": "646",
@@ -431,7 +525,8 @@
       "url": "https://t.me/appsecta/646",
       "views": 170,
       "tags": [],
-      "image": "/img/blog/646.jpg"
+      "image": "/img/blog/646.jpg",
+      "text_en": "For architecture lovers 🫡"
     },
     {
       "id": "618",
@@ -451,7 +546,8 @@
         "containersecurity",
         "pmcases"
       ],
-      "image": "/img/blog/618.jpg"
+      "image": "/img/blog/618.jpg",
+      "text_en": "😁 cdxgen-distroless: SBOM in CI without shell and dependencies\n\nSalute,\nI posted an image of the SBOM generator cdxgen, - distroless\n\nLike the turnip, be glad that you liked it, dear heart ;)\n\nWhy do we need it?\nThe build agent runs someone else's build code, package scripts - cdxgen only reads manifests and lock files, the project is mounted for reading, the container does not need a network\nWhat's inside?\n\n- cdxgen 12.9.0 (Debian 13, Node.js 24), that is, the image version is equal to the cdxgen version\n- No shell, apt, npm and pip\n- Unprivileged user, capabilities not needed\n- uv and Python 3.12 (without a lock file, uv resolves dependencies first, and cdxgen builds the SBOM without a network)\n- linux/amd64 and linux/arm64, about 90 MB compressed\n\nFeatures\n\n- Basic images are pinned by digest\n- Before each publication, the pipeline launches gitleaks, hadolint and Trivy (critical and high with an available fix stop the release), the very presence of critics and highs is cut out, read the false positive here\n- The image is cosigned with SBOM\n- The GitHub Release contains the SBOM of the image itself in SPDX\n- zlib from the base image has been replaced by a fixed version from Debian sid: CVE-2026-76844 and CVE-2026-85091 are closed (there is no fix in Debian 13 yet)\n\nWhat about the ties?\nToday it finds 37 medium and 11 low in the image. Critical and high are not, given the exceptions from the repository. Without them, Trivy will show CVE-2026-76844 and CVE-2026-85091 as high and CVE-2026-27171 as medium in zlib: it checks against the package status in Debian 13, where there are no fixes yet. The image contains the corrected zlib1g 1.3.2-4 from sid\nWhat's missing from the image?\n\nJDK, Maven, Gradle, Go, .NET SDK. cdxgen sees only what is written in manifests and lock files\n\nWe’ll finish it as we go, for now at this level let’s see what interests you\n\nLinks\n- GitHub: https://github.com/geminishkv/cdxgen-distroless\n- Release 12.9.0: https://github.com/geminishkv/cdxgen-distroless/releases/tag/v12.9.0\n- Docker Hub: https://hub.docker.com/r/geminishkvdev/cdxgen-distroless\n- GHCR: https://github.com/geminishkv/cdxgen-distroless/pkgs/container/cdxgen-distroless\n- cdxgen: https://github.com/CycloneDX/cdxgen\n\n#appsec #devsecops #specialty #toolchain #techsolution #paper #sbom #sca #containersecurity #pmcases"
     },
     {
       "id": "616",
@@ -461,7 +557,8 @@
       "views": 75,
       "tags": [
         "lol"
-      ]
+      ],
+      "text_en": "Healthy again \nWell, as if to say again that they can only go to IBeshechka after an Indian - this is already a classic that still cannot reach people.\nIt seems strange, but we want to save the bones, but it doesn’t work out 🙃️️️️️️\n\n#lol"
     },
     {
       "id": "615",
@@ -479,7 +576,8 @@
         "riskanalys",
         "кулуарка"
       ],
-      "image": "/img/blog/615.jpg"
+      "image": "/img/blog/615.jpg",
+      "text_en": "🏆 A small reminder about https://guardconf.ru\n\nI'll be glad to see you 🫶🙏\n\n#appsec #conf #meetup #devsecops #pmcases #vulnmanagement #riskanalys #backstage"
     },
     {
       "id": "613",
@@ -490,7 +588,8 @@
       "tags": [
         "lol"
       ],
-      "image": "/img/blog/613.jpg"
+      "image": "/img/blog/613.jpg",
+      "text_en": "🫶 Fireworks,\nObserve the gap with AI and how powerfully people’s production has been shaken by 10+k Bachey\n\nWell, the guy obviously put it out as requested 😅🤣😟\n\n#lol"
     },
     {
       "id": "612",
@@ -499,7 +598,8 @@
       "url": "https://t.me/appsecta/612",
       "views": 94,
       "tags": [],
-      "image": "/img/blog/612.jpg"
+      "image": "/img/blog/612.jpg",
+      "text_en": "😁 Fireworks,\nHappy holiday, did you know that thanks to Minin and the second militia, the treasury was replenished with 20% taxes (1/5 of the population) for protection and repelling the Poles? Therefore, this holiday appeared and its original date was 7, and by the way, an interesting fact - the same holiday is now in Italy)"
     },
     {
       "id": "609",
@@ -519,7 +619,8 @@
         "containersecurity",
         "pmcases"
       ],
-      "image": "/img/blog/609.jpg"
+      "image": "/img/blog/609.jpg",
+      "text_en": "🏆 Create your cdxgen image on distroless step by step\n\nSalute,\nLet's continue the topic of the last post, but now we will look at the technical implementation\nDockerfile - distroless without shell: databases by digest, dependencies by lock, build secrets outside layers\n\n• cdxgen image: SBOM from lock files without network\n• Resolve Python projects without lock via uv without installation and assembly\n• Databases and npm packages only through Nexus\n• Interpreter for uv pip compile without downloading CPython from the Internet: stdlib without pip, ensurepip, idle and tkinter\n• Explicit unprivileged uid of nonroot base\n\nARG BUILD_IMAGE=$REG/node:24-alpine@sha256:…\nARG UV_IMAGE=$REG/astral-sh/uv:0.12.23@sha256:…\nARG PYTHON_IMAGE=$REG/python:3.12.12-slim@sha256:…\nARG BASE_IMAGE=$REG/distroless/nodejs24-debian13:nonroot@sha256:…\n\nFROM ${UV_IMAGE} AS uv\nFROM ${PYTHON_IMAGE} AS python\nWORKDIR /usr/local/lib/python3.12\nRUN rm -rf ensurepip idlelib tkinter turtledemo pydoc_data config-3.12-* site-packages/*\n\nFROM ${BUILD_IMAGE} AS build\nWORKDIR /opt/cdxgen\nCOPY package.json package-lock.json ./\nRUN --mount=type=secret,id=npmrc,target=/root/.npmrc \\\n    --mount=type=secret,id=ca,target=/root/ca.pem \\\nNODE_EXTRA_CA_CERTS=/root/ca.pem\\\n    npm ci --omit=dev --omit=optional --ignore-scripts --no-audit --no-fund\n\nFROM ${BASE_IMAGE}\nCOPY --from=build /opt/cdxgen /opt/cdxgen\nCOPY --from=uv /uv /usr/local/bin/uv\nCOPY --from=python /usr/local/bin/python3.12 /usr/local/bin/\nENV HOME=/tmp\nWORKDIR /app\nUSER 65532:65532\nHEALTHCHECK NONE\nENTRYPOINT [\"/nodejs/bin/node\", \"/opt/cdxgen/node_modules/@cyclonedx/cdxgen/bin/cdxgen.js\"]\n\nJenkins (simplified example)\n// Image on the agent with docker or podman: build, SBOM check, Trivy\n// Build on the agent network and rootless docker does not write to the agent directories, the container is temporary\n\nclass CdxgenStep {\n\n    static void run(def steps, Map project, String image, String index, String credentialsId) {\nsteps.withCredentials([steps.usernamePassword(credentialsId: credentialsId,\n                usernameVariable: 'UV_INDEX_NEXUS_USERNAME', passwordVariable: 'UV_INDEX_NEXUS_PASSWORD')]) {\n            steps.sh script(project, image, index)\n        }\n    }\n\n    static String script(Map project, String image, String index) {\n        String registry = image.tokenize('/')[0]\n        String mount = project.dir == '.' ? '\"$PWD\"' : \"\\\"\\$PWD/${project.dir}\\\"\"\n        String source = mount\nString s = 'set -e\\ncfg=$(mktemp -d); req=$(mktemp -d); cid=\"\"\\n' +\n            'trap \\'[ -n \"$cid\" ] && docker rm -f \"$cid\" >/dev/null 2>&1; rm -rf \"$cfg\" \"$req\"\\' EXIT\\n' +\n            'export DOCKER_CONFIG=\"$cfg\"\\n' +\n            '{ set +x; } 2>/dev/null\\n' +\n\"printf '%s' \\\"\\$UV_INDEX_NEXUS_PASSWORD\\\" | docker login ${registry} -u \\\"\\$UV_INDEX_NEXUS_USERNAME\\\" --password-stdin\\n\" +\n            'set -x\\n'\n        if (!project.lock) {\n            s += \"cid=\\$(docker create -e HOME=/tmp -e UV_INDEX_NEXUS_USERNAME -e UV_INDEX_NEXUS_PASSWORD -v ${mount}:/app:ro \" +\n\"--entrypoint /usr/local/bin/uv ${image} pip compile /app/pyproject.toml --no-config --no-build --no-python-downloads \" +\n                \"--python-version 3.12 --python-platform x86_64-manylinux_2_28 --default-index nexus=${index} -o /tmp/requirements.txt)\\n\" +\n'docker start -a \"$cid\" || { echo \"uv did not resolve dependencies: package without wheels, dynamic metadata or version not in the index; reliable path - lock file\"; exit 1; }\\n' +\n'docker cp \"$cid\":/tmp/requirements.txt \"$req\"/requirements.txt\\n' +\n                'docker rm \"$cid\" >/dev/null; cid=\"\"\\n'\n            source = '\"$req\"'\n        }\n        s += \"cid=\\$(docker create --network none -e HOME=/tmp -v ${source}:/app:ro -w /app ${image} \" +\n            \"-t python --spec-version 1.6 --no-install-deps --no-recurse -o /tmp/${project.bom} /app)\\n\" +\n\"docker start -a \\\"\\$cid\\\"\\ndocker cp \\\"\\$cid\\\":/tmp/${project.bom} ${project.bom}\"\n        return s\n    }\n}\n\n#appsec #devsecops #specialty #toolchain #techsolution #paper #sbom #sca #containersecurity #pmcases"
     },
     {
       "id": "608",
@@ -533,7 +634,8 @@
         "claudecode",
         "cursor"
       ],
-      "image": "/img/blog/608.jpg"
+      "image": "/img/blog/608.jpg",
+      "text_en": "😈 The official Claude Code extension on the Cursor marketplace has been replaced with a version with a backdoor\n— A malicious version of the official Anthropic Claude Code extension was distributed through the Cursor extension marketplace for almost 12 hours, during which time approximately 5,000 users managed to install it\nThe malware tried to deploy an SSH backdoor on Windows, macOS and Linux. Launched automatically when the extension was loaded and did not require any user action\nOn the infected machine, the malware collected information: user and host name, OS version, architecture data, Git-email, public IP address, paths to home and work directories\nHe also separately checked the names of environment variables and searched among them for those containing KEY, TOKEN, SECRET, PASS, AWS or GCP\n\nThe issue affected versions 2.1.312 and 2.1.313.\n\n➡️https://xakep.ru/2026/11/02/claude-code-fake/\n#News #AI #ClaudeCode #Cursor // @nsis // max.ru/nsis"
     },
     {
       "id": "607",
@@ -553,7 +655,8 @@
         "containersecurity",
         "pmcases"
       ],
-      "image": "/img/blog/607.jpg"
+      "image": "/img/blog/607.jpg",
+      "text_en": "🏆 Your cdxgen image under restrictions: why and how?\n\nFirework,\nLet's look at a problem today where the finished cdxgen-python312 did not pass the internal gate, because its SLES 15.6 base carries 4 Critical and 130 High on any version. But it’s kind of strange, isn’t it?\n12.6.0 drags tar with Critical, and overrides do not help here, since the gate looks at the published package, and not the final tree.\nWe took 12.8.3 with a clean own lock, and raised undici 7.28.0 (High CVE-2026-13697) via overrides to 7.30.1 - for the purity of our image and just for fun\nThese are vulnerabilities of the database, not cdxgen, but the gate doesn’t care about this and therefore has to solve a non-standard case. Of course, there is also a temporary option for Java 11, but I installed the project via pip inside the image, that is, I executed someone else’s assembly code - which is also not the most correct\nWhat did you have to collect and make safe?\n\n• Multi-stage assembly: \n- node:24-alpine\n- npm ignoring --omit=dev, --ignore-scripts\n— a lock file with hashes, as well as all digest databases (the cdxgen version is taken from package.json, the digest image address goes into the CI step config)\n• The registry account and the root of the internal CA are embedded, which come with assembly secrets and are not present in the layers\n• Base distroless/nodejs24-debian13:nonroot without shell and package manager\n• Costs USER 65532, and HEALTHCHECK NONE since it is a one-time CLI\n— uv and Python 3.12 (stdlib without pip, ensurepip, idle and tkinter) only for resolving projects without a lock file\n- during assembly: hadolint, Checkov, trivy config, SBOM image, trivy image\n— Publication in the registry only if there are zero Critical and High hits\n\nHow do we launch?\n• Each project directory is a separate run with --no-recurse (the recursive pass took uv.lock and lost the requirements.txt of the neighboring directory)\n• The directory is mounted read-only, the SBOM is taken by docker cp, and on docker agents rootless\n• There is a lock file: --network none, --no-install-deps\n• No lock file:\n- uv pip compile --no-build --no-config --no-python-downloads by internal index, that is, nothing is installed or assembled, the project code and dependencies are not executed\n— --no-config prevents the project from replacing the index via uv.toml\n• cdxgen builds SBOM based on the received requirements.txt without a network\n• The index account gets into the container only by the name of the environment variable\n• Login to the registry - to temporary DOCKER_CONFIG, which is deleted\n• Dev dependencies are cut by a separate filter for the markup of lock files (npm, yarn, pnpm, uv, poetry, pdm, Pipfile, composer) \n• For Frontend, bundle dependencies are often located in devDependencies and go to production\n\nHow do we control it?\n• The image is rebuilt with a new version of cdxgen and updating the databases with a separate job with the same checks\n• Trivy does not see the Python interpreter in /usr/local: it does not have package metadata (update by changing the digest database)\n• A package without wheels or a project with dynamic metadata does not pass through --no-build: the step crashes loudly, with the package name, and does not return an empty SBOM\n\nTroubleshoot\n• BuildKit with --network host writes its own /etc/hosts: the name of the internal registry goes to external DNS and is treated with --add-host\n• In container networks, there is no DNS on agents: resolve is with --network host, lock file mode is with --network none\n• netrc under rootless is not readable, uv silently goes without an account\n\nBottom line\n• For you, the finished image may not be suitable for the internal loop, because the base did not pass the gate, and the mode without a lock file executed the project code\n• At the same time, your image on distroless solved both problems: without shell, from nonroot, according to digest, zero Critical and High vulnerabilities - and the logic and functionality are not lost, only limited by what is used in your circuit\n• SBOM is built for each directory: with a lock file without a network, without a lock file - via uv without assembly\n• Pain - image support and a couple of recorded blind spots (better than unconditional acceptance of information security risks)\n\n#appsec #devsecops #specialty #toolchain #techsolution #paper #sbom #sca #containersecurity #pmcases"
     },
     {
       "id": "606",
@@ -562,7 +665,8 @@
       "url": "https://t.me/appsecta/606",
       "views": 90,
       "tags": [],
-      "image": "/img/blog/606.jpg"
+      "image": "/img/blog/606.jpg",
+      "text_en": "🚨 Official Claude Code VS Code extension compromised in a supply chain attack.\n\nAttackers injected a malicious loader into v2.1.313 to install a persistent SSH backdoor, add their SSH key, and send host data.\n\nUp to 5,000 users installed the malicious version.\n\nRead: https://thehackernews.com/2026/10/official-claude-code-vs-code-extension.html"
     },
     {
       "id": "603",
@@ -574,7 +678,8 @@
         "research",
         "appsec"
       ],
-      "image": "/img/blog/603.jpg"
+      "image": "/img/blog/603.jpg",
+      "text_en": "Our beloved balalaika opened an attack chain\n\nStart researching what’s going on on your PC:\n\nFor VS Code, the Claude Code plugin reported:\n- persistence in the system via authorized_keys, LaunchAgent on macOs and scheduled task on Windows;\n- reverse SSH tunnel to 134.209.82.225\n\n#research #appsec"
     },
     {
       "id": "602",
@@ -582,7 +687,8 @@
       "date": "2026-10-29",
       "url": "https://t.me/appsecta/602",
       "views": 111,
-      "tags": []
+      "tags": [],
+      "text_en": "UPD: \n\n• For the context of the bundle - https://www.cve.org/CVERecord?id=CVE-2026-111497\n• And the number on the screen is https://www.cve.org/CVERecord?id=CVE-2026-42069"
     },
     {
       "id": "601",
@@ -594,7 +700,8 @@
         "research",
         "appsec"
       ],
-      "image": "/img/blog/601.jpg"
+      "image": "/img/blog/601.jpg",
+      "text_en": "Ooh, look, another beautiful thing has arrived (baiting)\nThe topic of this analysis \n\n#research #appsec"
     },
     {
       "id": "600",
@@ -603,7 +710,8 @@
       "url": "https://t.me/appsecta/600",
       "views": 122,
       "tags": [],
-      "image": "/img/blog/600.jpg"
+      "image": "/img/blog/600.jpg",
+      "text_en": "A little cuteness 🙃"
     },
     {
       "id": "599",
@@ -612,7 +720,8 @@
       "url": "https://t.me/appsecta/599",
       "views": 139,
       "tags": [],
-      "image": "/img/blog/599.jpg"
+      "image": "/img/blog/599.jpg",
+      "text_en": "Fireworks, \nDear heart, a little for the mood, listen - it really drives me 🫶🙃\n\nLink"
     },
     {
       "id": "598",
@@ -623,7 +732,8 @@
       "tags": [
         "lol"
       ],
-      "image": "/img/blog/598.jpg"
+      "image": "/img/blog/598.jpg",
+      "text_en": "Stalking meme\n\n#lol"
     },
     {
       "id": "596",
@@ -634,7 +744,8 @@
       "tags": [
         "lol"
       ],
-      "image": "/img/blog/596.jpg"
+      "image": "/img/blog/596.jpg",
+      "text_en": "🙃\n\n#lol"
     },
     {
       "id": "592",
@@ -643,7 +754,8 @@
       "url": "https://t.me/appsecta/592",
       "views": 163,
       "tags": [],
-      "image": "/img/blog/592.jpg"
+      "image": "/img/blog/592.jpg",
+      "text_en": "I don't understand 🌚"
     },
     {
       "id": "591",
@@ -658,7 +770,8 @@
         "pentest",
         "redteam"
       ],
-      "image": "/img/blog/591.jpg"
+      "image": "/img/blog/591.jpg",
+      "text_en": "🧪 PHP2Shell - from big headlines to practical use\nAfter the disclosure of PHP2Shell, the media started talking about massive hacking of PHP servers. However, the presence of a critical vulnerability does not mean that there is a universal and stable RCE exploit for it.\nWe analyzed public PoCs and deployed 11 laboratory benches with PHP 7.2-8.5, including a full-fledged WordPress with MySQL, to evaluate the reproducibility of attacks on different versions and configurations.\n🔬 Test results:\n1. PHP 8.4.26 and 8.5.11 - remote command execution (RCE) confirmed\n2. WordPress - successful operation in 2 out of 3 attempts on a fresh PHP worker\n3. PHP 8.3.35 - memory address leaked, but RCE not reached\n4. PHP 8.2 and 7.x - the chain used did not work, this does not exclude other methods of exploitation\n5. PHP 8.4.27 - control build with correction, operation was not reproduced\n\n🛠 We have developed our own tool:\n1. Scanner to detect signs of vulnerability based on PHP’s response to memory exhaustion\n2. At 11 stands, the scanner detected signs in all 10 uncorrected configurations and correctly identified the corrected assembly\n3. Experimental RCE module with adaptation to a specific PHP build\n\n⁉️ What limits operation:\n1. The tested chain targets Apache with mod_php and specific PHP settings\n2. It is necessary to take into account the location of functions in memory and the differences between assemblies and libraries\n3. Even if these conditions are met, operation remains unstable\n4. It’s much easier to crash a PHP process than to execute commands remotely\n5. The absence of RCE in our tests does not mean that other versions or configurations with PHP-FPM are protected\nPHP2Shell poses a serious threat, but mass automated exploitation is much more complex than the publications might suggest. Laboratory test results do not replace the need for timely corrections.\n⚠️ Important: The scanner intentionally causes the PHP process to run out of memory, which can lead to DoS. Use only in a controlled environment, do not run on production servers without risk assessment\n🔗 https://github.com/cleverg0d/php2shell\n🔗 and interesting analysis https://calif.io/php2shell/\n#PHP2Shell #PHP #RCE #Pentest #RedTeam"
     },
     {
       "id": "590",
@@ -666,7 +779,8 @@
       "date": "2026-10-22",
       "url": "https://t.me/appsecta/590",
       "views": 122,
-      "tags": []
+      "tags": [],
+      "text_en": "Right there in the furnace 😅"
     },
     {
       "id": "588",
@@ -674,7 +788,8 @@
       "date": "2026-10-22",
       "url": "https://t.me/appsecta/588",
       "views": 150,
-      "tags": []
+      "tags": [],
+      "text_en": "🖋️ PHP2Shell: Two Unpatched Critical PHP RCE Flaws (CVSS 9.2) Trigger Emergency Security Alert 🖋️\n\nThis story is developing and was written before PHP's scheduled 1400 UTC release on October 21. Once the release is out, the affected and fixed versions below are confirmed by the official advisory.  PHP will ship an outofcycle security release at 1400 UTC today, October 21, for two critical vulnerabilities that its security team has rated 9.2 on the CVSS v4.0 scale but has not described.  .\n\n📖 Read more.\n\n🔗 Via \"The Hacker News\"\n\n----------\n👁️ See on @cibsecurity"
     },
     {
       "id": "587",
@@ -686,7 +801,8 @@
         "research",
         "appsec",
         "specialty"
-      ]
+      ],
+      "text_en": "😅 Fireworks, \nDoes the day start with a roast?\nWho frantically went to look at php versions in projects, Docker builds and infra? \n\n“Run, my children” (c)\nIn fact, this is really painful for sales, since many people wrap versions on a VM and run them. So pay attention to this story, today and now. \n\nCVE-2026-108619\nCVE-2026-109618\nBrief summary:\nUse-adter-free occurs when the software continues to use memory (its block) after it has been freed. The structure determined by the attacker manages to get into this block and is executed according to his will.\nThe attack is contained in session.upload_progress, where the herndler caches pointers to HashTable buckets, after which the attacker uses the freed memory with an fcall structure through the execution of zend_call_function - in fact, system().\nIt is implemented by sending a processed POST request to any web face and receiving command execution on behalf of the server. Cool? 🙃\n\n#research #appsec #specialty"
     },
     {
       "id": "584",
@@ -697,7 +813,8 @@
       "tags": [
         "lol"
       ],
-      "image": "/img/blog/584.jpg"
+      "image": "/img/blog/584.jpg",
+      "text_en": "Dear God, we pass it on to ours \n\n#lol"
     },
     {
       "id": "583",
@@ -705,7 +822,8 @@
       "date": "2026-10-20",
       "url": "https://t.me/appsecta/583",
       "views": 129,
-      "tags": []
+      "tags": [],
+      "text_en": "PS: I thought I would do some stuffing with interesting notes that you may not know (most likely) when I’m overloaded or can’t make a quality technopost.\nSo if you want it like that, like it, I’ll be pleased to know that it’s valuable to you, hugs 🫶🙏"
     },
     {
       "id": "582",
@@ -716,7 +834,8 @@
       "tags": [
         "compliance",
         "pmcases"
-      ]
+      ],
+      "text_en": "So, offtopic, but still, when we talk about legal entities and their interaction for business, we often encounter the problem of the legal justification for the processing and transfer of personal data.\nFew people know that there are restrictions on applications for registration as a personal data operator, so a current list has been released from the regulator, which tells us about trusted (conditionally) countries, and the wording is as follows -\n“List of countries providing adequate protection of the rights of personal data subjects”\n\nRKN Order N 253 dated 09/16/2026 (published 10/19/26)\nWhen a business builds work processes, we should take into account the risks of transferring this data and requirements, because they will come and ask information security 🙃\n\n#compliance #pmcases"
     },
     {
       "id": "581",
@@ -727,7 +846,8 @@
       "tags": [
         "lol"
       ],
-      "image": "/img/blog/581.jpg"
+      "image": "/img/blog/581.jpg",
+      "text_en": "“My eyes got dark”\n\n#lol\n\nPS: soon there will be a very good quality release"
     },
     {
       "id": "580",
@@ -738,7 +858,8 @@
       "tags": [
         "lol"
       ],
-      "image": "/img/blog/580.jpg"
+      "image": "/img/blog/580.jpg",
+      "text_en": "Current news for today in information security\n\n#lol"
     },
     {
       "id": "579",
@@ -749,7 +870,8 @@
       "tags": [
         "иу10_важное"
       ],
-      "image": "/img/blog/579.jpg"
+      "image": "/img/blog/579.jpg",
+      "text_en": "❗️️️️️️️At Moscow State Technical University named after. N.E. Bauman will create a faculty of information security\nOctober 15 at MSTU. N.E. Bauman, a meeting of the Academic Council was held with the participation of the Minister of Science and Higher Education of the Russian Federation Valery Falkov. At the meeting, it was decided to create a faculty of information security.\nThe new faculty will appear as part of the structural changes in the scientific and educational complex “Informatics and Control Systems”. The faculty will include two specialized departments - PS 10 “Information Protection” and PS 8 “Information Security”. The faculty will focus on training in the 10th group of specialties.\nFor BAUMANTEKH (department IP10 “Information Security” + RUSC “Security”) this is an important stage in the development of information security at the university: specialized departments are united within an independent faculty, and the training of information security specialists receives a single organizational outline.\nMikhail Sychev, founder of the department PS10, first deputy head. department, director of the Russian Scientific Research Center \"Safety\" MSTU. N.E. Bauman:\n“It was clear that the creation of a separate department of information security was necessary, and we have been waiting for this decision for a long time. This is a natural development of our direction.”\nThere are a lot of organizational decisions to be made in the near future. questions - we can handle them all!\n🤝️️️️️️ Dear colleagues, partners and students, we congratulate you on this significant event! A new chapter begins for information security in Baumanka.\n#IU10_important"
     },
     {
       "id": "578",
@@ -760,7 +882,8 @@
       "tags": [
         "lol"
       ],
-      "image": "/img/blog/578.jpg"
+      "image": "/img/blog/578.jpg",
+      "text_en": "Well, for the mood \n\n#lol"
     },
     {
       "id": "577",
@@ -768,7 +891,8 @@
       "date": "2026-10-16",
       "url": "https://t.me/appsecta/577",
       "views": 120,
-      "tags": []
+      "tags": [],
+      "text_en": "Fireworks,\nDear heart, I just want to remind you that on this day, as always, is the best 🫶🙃"
     },
     {
       "id": "576",
@@ -779,7 +903,8 @@
       "tags": [
         "lol"
       ],
-      "image": "/img/blog/576.jpg"
+      "image": "/img/blog/576.jpg",
+      "text_en": "Just \"shhh\"\n\n#lol"
     },
     {
       "id": "575",
@@ -841,7 +966,8 @@
         "gost",
         "specialty"
       ],
-      "image": "/img/blog/563.jpg"
+      "image": "/img/blog/563.jpg",
+      "text_en": "😅Fireworks, \nA little something new in PD, as well as toys with modifications of their own and/or other people’s photos, I had some guys at one of the conferences running a photo like this, so here it is:\nAI content with images of Russians without legal basis was recognized as a violation of the legislation on personal data by the decision of the Tagansky District Court of Moscow, which satisfied the claim of RKN against the foreign domain registrar NameSilo, LLC (decision dated 06/04/2026 in case No. 2-1452/2026)\nThe dispute concerned the site slygen.ai, on which RKN, during monitoring, identified content created by AI using photos and videos of Russian citizens\nYou can read the details from your colleagues\n\n#compliance #gost #specialty"
     },
     {
       "id": "562",
