@@ -2,11 +2,33 @@
   "subscribers": 374,
   "posts": [
     {
+      "id": "722",
+      "text": "#lol",
+      "date": "2026-12-22",
+      "url": "https://t.me/appsecta/722",
+      "views": 98,
+      "tags": [
+        "lol"
+      ],
+      "image": "/img/blog/722.jpg"
+    },
+    {
+      "id": "721",
+      "text": "Немного питерского в ленту \n\n#lol",
+      "date": "2026-12-22",
+      "url": "https://t.me/appsecta/721",
+      "views": 88,
+      "tags": [
+        "lol"
+      ],
+      "image": "/img/blog/721.jpg"
+    },
+    {
       "id": "720",
       "text": "Ух, утреннее 🤣\n\n#lol",
       "date": "2026-12-19",
       "url": "https://t.me/appsecta/720",
-      "views": 72,
+      "views": 133,
       "tags": [
         "lol"
       ],
@@ -18,7 +40,7 @@
       "text": "Родное сердце, короче, ну ты понимаешь 🫡😅🫶\n\n#lol",
       "date": "2026-12-18",
       "url": "https://t.me/appsecta/719",
-      "views": 89,
+      "views": 135,
       "tags": [
         "lol"
       ],
@@ -30,7 +52,7 @@
       "text": "Мне тут подкатили стикерпак подходящий для ситуаций любого рода в рабочий день 😅🙃\n\nДелюсь по братски \n\n#lol",
       "date": "2026-12-17",
       "url": "https://t.me/appsecta/714",
-      "views": 94,
+      "views": 115,
       "tags": [
         "lol"
       ],
@@ -41,7 +63,7 @@
       "text": "#lol",
       "date": "2026-12-16",
       "url": "https://t.me/appsecta/713",
-      "views": 114,
+      "views": 131,
       "tags": [
         "lol"
       ],
@@ -53,7 +75,7 @@
       "text": "🚨 Mailbird confirms malware was hidden in some official Windows installers and in-app updates for its Mailbird Next email client.\n\nBoth clean and infected copies carried the same version number — 4.38.2.\n\nHow to check if your PC was affected → https://thehackernews.com/2026/12/malware-found-in-official-mailbird.html",
       "date": "2026-12-14",
       "url": "https://t.me/appsecta/712",
-      "views": 133,
+      "views": 146,
       "tags": [],
       "image": "/img/blog/712.jpg",
       "text_en": "🚨 Mailbird confirms malware was hidden in some official Windows installers and in-app updates for its Mailbird Next email client.\n\nBoth clean and infected copies carried the same version number — 4.38.2.\n\nHow to check if your PC was affected → https://thehackernews.com/2026/12/malware-found-in-official-mailbird.html"
@@ -63,7 +85,7 @@
       "text": "hotd0g\n\nНа GitHub слили 0day-эксплоит для iOS, который позволяет приложениям обходить песочницу и читать ваши данные без разрешения.\n\nЗаявлен доступ на чтение и запись к файлам в директориях Containers, Media и Library. На практике это означает, что сейчас любое приложение может незаметно прочитать ваши переписки (если локальная бд не зашифрована), слить фотографии, скопировать документы или подменить данные других приложений.\n\nСамое интересное — исследователь сообщил Apple об уязвимости ещё 24 июля. Спустя почти пять месяцев ему так никто и не ответил. При этом фикса до сих пор нет, а диапазон уязвимых версий охватывает более 5 лет (от iOS 15.0 до последней 27.3)",
       "date": "2026-12-12",
       "url": "https://t.me/appsecta/711",
-      "views": 147,
+      "views": 158,
       "tags": [],
       "text_en": "hotd0g\n\nA 0day exploit for iOS has been leaked to GitHub, allowing apps to bypass the sandbox and read your data without permission.\nRead and write access to files in the Containers, Media and Library directories is claimed. In practice, this means that now any application can quietly read your correspondence (if the local database is not encrypted), leak photos, copy documents, or replace the data of other applications.\nThe most interesting thing is that the researcher informed Apple about the vulnerability on July 24th. Almost five months later, no one has answered him. At the same time, there is still no fix, and the range of vulnerable versions covers more than 5 years (from iOS 15.0 to the latest 27.3)"
     },
@@ -72,7 +94,7 @@
       "text": "Ну и под конец рабочего дня приятные и очень милые подгоны от коллег, - это всегда ценно 🫶🙏\n\nКлассных выходных, обнял приподнял родное сердце \n\nСкоро будем возвращаться в техничку, пока разрываюсь максимально 🙃\n\n#specialty #course",
       "date": "2026-12-11",
       "url": "https://t.me/appsecta/710",
-      "views": 139,
+      "views": 161,
       "tags": [
         "specialty",
         "course"
@@ -85,7 +107,7 @@
       "text": "Когда подходишь с умом к делу 🙃\n\n#lol",
       "date": "2026-12-11",
       "url": "https://t.me/appsecta/709",
-      "views": 134,
+      "views": 158,
       "tags": [
         "lol"
       ],
@@ -97,7 +119,7 @@
       "text": "Помни, что не только намек это, но и важное напоминание для тебя 🫶🙏",
       "date": "2026-12-09",
       "url": "https://t.me/appsecta/708",
-      "views": 162,
+      "views": 166,
       "tags": [],
       "image": "/img/blog/708.jpg",
       "text_en": "Remember that this is not only a hint, but also an important reminder for you 🫶🙏"
@@ -107,7 +129,7 @@
       "text": "«Памагите» (с)\n\n#lol",
       "date": "2026-12-09",
       "url": "https://t.me/appsecta/707",
-      "views": 173,
+      "views": 176,
       "tags": [
         "lol"
       ],
@@ -119,7 +141,7 @@
       "text": "Декабрьский Microsoft Patch Tuesday - 1327 уязвимостей. Что ж, будем посмотреть... 🙄\n\n@avleonovlive",
       "date": "2026-12-08",
       "url": "https://t.me/appsecta/706",
-      "views": 167,
+      "views": 168,
       "tags": [],
       "image": "/img/blog/706.jpg",
       "text_en": "December Microsoft Patch Tuesday - 1327 vulnerabilities. Well, we'll see... 🙄\n\n@avleonovlive"
@@ -129,7 +151,7 @@
       "text": "🤣🤣🤣\n\n#lol",
       "date": "2026-12-08",
       "url": "https://t.me/appsecta/705",
-      "views": 168,
+      "views": 170,
       "tags": [
         "lol"
       ],
@@ -141,7 +163,7 @@
       "text": "77% российских компаний планируют усилить кибербезопасность в 2027 году. \n\n🛡️ «Лаборатория Касперского» выделила пять основных тенденций, которые будут определять развитие корпоративной кибербезопасности в 2027 году. В основу прогноза легли результаты опроса 1800 сотрудников компаний из разных стран, в том числе России. Об этом сообщает CNews.\n\n🔹 Рост роли кибербезопасности в бизнесе. Компании будут чаще привлекать ИБ-специалистов на этапе планирования технологических проектов и заранее закладывать расходы на защиту в бюджет.\n\n🔹 Развитие кадрового потенциала. В 2026 году 74% российских компаний увеличили бюджет на информационную безопасность. Среди основных причин — расширение команд и обучение сотрудников.\n\n🔹 Рост спроса на платформенные решения. При выборе ИБ-инструментов компании будут уделять больше внимания их совместимости и возможности объединения данных из разных систем.\n\n🔹 Безопасное внедрение ИИ. Особое внимание бизнес будет уделять защите корпоративных данных при использовании нейросетей и предотвращению рисков, связанных с теневым ИИ.\n\n🔹 Переход от внедрения ИИ к управлению его использованием. Компании будут формировать перечни разрешённых инструментов, разграничивать права доступа и устанавливать правила работы с конфиденциальными данными.",
       "date": "2026-12-07",
       "url": "https://t.me/appsecta/704",
-      "views": 167,
+      "views": 169,
       "tags": [],
       "text_en": "77% of Russian companies plan to strengthen cybersecurity in 2027.\n🛡️ Kaspersky Lab has identified five main trends that will determine the development of corporate cybersecurity in 2027. The forecast was based on the results of a survey of 1,800 company employees from different countries, including Russia. CNews reports this.\n🔹 Growing role of cybersecurity in business. Companies will more often involve information security specialists at the planning stage of technology projects and budget for protection costs in advance.\n🔹 Development of human resources. In 2026, 74% of Russian companies increased their information security budget. The main reasons include expanding teams and training employees.\n🔹 Growing demand for platform solutions. When choosing information security tools, companies will pay more attention to their compatibility and the ability to combine data from different systems.\n🔹 Safe implementation of AI. Businesses will pay special attention to protecting corporate data when using neural networks and preventing risks associated with shadow AI.\n🔹 The transition from introducing AI to managing its use. Companies will create lists of permitted tools, differentiate access rights and establish rules for working with confidential data."
     },
@@ -150,7 +172,7 @@
       "text": "Доброе утро, родное сердце, давай глянем на типичные отмазки \n\n#lol",
       "date": "2026-12-03",
       "url": "https://t.me/appsecta/698",
-      "views": 187,
+      "views": 188,
       "tags": [
         "lol"
       ],

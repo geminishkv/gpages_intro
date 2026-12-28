@@ -8,13 +8,31 @@
     <atom:link href="https://geminishkv.tech/rss.xml" rel="self" type="application/rss+xml"/>
     <description>Блог по AppSec &amp; DevSecOps — Илья Шмаков (geminishkv)</description>
     <language>ru-RU</language>
-    <lastBuildDate>Mon, 21 Dec 2026 07:14:10 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 07:10:59 GMT</lastBuildDate>
     <managingEditor>shmakovis@inbox.ru (Илья Шмаков)</managingEditor>
     <image>
       <url>https://geminishkv.tech/img/hero/avatar.jpg</url>
       <title>geminishkv — AppSec &amp; DevSecOps Блог (RU)</title>
       <link>https://geminishkv.tech/</link>
     </image>
+    <item>
+      <title>#lol</title>
+      <link>https://geminishkv.tech/blog/722/</link>
+      <guid isPermaLink="true">https://geminishkv.tech/blog/722/</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <description>#lol</description>
+      <enclosure url="https://geminishkv.tech/img/blog/722.jpg" type="image/jpeg" length="0"/>
+      <author>shmakovis@inbox.ru (Илья Шмаков)</author>
+    </item>
+    <item>
+      <title>Немного питерского в ленту</title>
+      <link>https://geminishkv.tech/blog/721/</link>
+      <guid isPermaLink="true">https://geminishkv.tech/blog/721/</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <description>Немного питерского в ленту  #lol</description>
+      <enclosure url="https://geminishkv.tech/img/blog/721.jpg" type="image/jpeg" length="0"/>
+      <author>shmakovis@inbox.ru (Илья Шмаков)</author>
+    </item>
     <item>
       <title>Ух, утреннее</title>
       <link>https://geminishkv.tech/blog/720/</link>
